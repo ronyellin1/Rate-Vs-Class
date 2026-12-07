@@ -1,0 +1,333 @@
+{
+  "growth": {
+    "U_beta1.0": {
+      "final_mean_norm": 37959.63187010748,
+      "log_slope": 0.9979,
+      "lin_slope": 6618.7729
+    },
+    "U_beta5.0": {
+      "final_mean_norm": 55077.99936500602,
+      "log_slope": 0.9975,
+      "lin_slope": 9603.4588
+    },
+    "C_beta1.0": {
+      "final_mean_norm": 9.072331279059952,
+      "log_slope": 0.1347,
+      "lin_slope": 0.8928
+    },
+    "C_beta5.0": {
+      "final_mean_norm": 11.133931498136265,
+      "log_slope": 0.1107,
+      "lin_slope": 0.9494
+    },
+    "I_beta1.0": {
+      "final_mean_norm": 1.0,
+      "log_slope": 0.0,
+      "lin_slope": -0.0
+    },
+    "I_beta5.0": {
+      "final_mean_norm": 1.0,
+      "log_slope": 0.0,
+      "lin_slope": -0.0
+    }
+  },
+  "clustering_I": {
+    "beta1.0": {
+      "n_clusters_t0": 32,
+      "n_clusters_final": 1,
+      "t_single_cluster": 6.0,
+      "cluster_count_trace_sampled": [
+        32,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "beta3.0": {
+      "n_clusters_t0": 32,
+      "n_clusters_final": 1,
+      "t_single_cluster": 24.0,
+      "cluster_count_trace_sampled": [
+        32,
+        2,
+        2,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1,
+        1
+      ]
+    },
+    "beta6.0": {
+      "n_clusters_t0": 32,
+      "n_clusters_final": 2,
+      "t_single_cluster": null,
+      "cluster_count_trace_sampled": [
+        32,
+        3,
+        3,
+        3,
+        3,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2,
+        2
+      ]
+    },
+    "beta9.0": {
+      "n_clusters_t0": 32,
+      "n_clusters_final": 3,
+      "t_single_cluster": null,
+      "cluster_count_trace_sampled": [
+        32,
+        4,
+        4,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3,
+        3
+      ]
+    }
+  },
+  "consensus_I": {
+    "beta0.5": {
+      "residual_|F|": 0.0,
+      "top3_Re_eig": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "n_zero_modes(|Re|<1e-4)": 2,
+      "typical_contracting_eig": -1.0,
+      "nonnormality": 0.0,
+      "max_transient_amp": 1.0
+    },
+    "beta2.0": {
+      "residual_|F|": 0.0,
+      "top3_Re_eig": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "n_zero_modes(|Re|<1e-4)": 2,
+      "typical_contracting_eig": -1.0,
+      "nonnormality": 0.0,
+      "max_transient_amp": 1.0
+    },
+    "beta8.0": {
+      "residual_|F|": 0.0,
+      "top3_Re_eig": [
+        0.0,
+        -0.0,
+        -1.0
+      ],
+      "n_zero_modes(|Re|<1e-4)": 2,
+      "typical_contracting_eig": -1.0,
+      "nonnormality": 0.0,
+      "max_transient_amp": 1.0
+    }
+  },
+  "antipodal_saddle_I": {
+    "beta0.5": {
+      "residual_|F|": 2.7755575615628914e-17,
+      "lambda_u_numeric": 0.537883,
+      "lambda_u_analytic_2g_sigma(-2beta)": 0.537883,
+      "ratio": 1.0,
+      "n_unstable(Re>1e-6)": 2,
+      "nonnormality": 0.0,
+      "max_transient_amp": 403.4288,
+      "t_of_max": 11.155
+    },
+    "beta1.0": {
+      "residual_|F|": 5.551115123125783e-17,
+      "lambda_u_numeric": 0.238406,
+      "lambda_u_analytic_2g_sigma(-2beta)": 0.238406,
+      "ratio": 1.0,
+      "n_unstable(Re>1e-6)": 2,
+      "nonnormality": 0.0,
+      "max_transient_amp": 403.4288,
+      "t_of_max": 25.167
+    },
+    "beta2.0": {
+      "residual_|F|": 3.188872858294072e-16,
+      "lambda_u_numeric": 0.035972,
+      "lambda_u_analytic_2g_sigma(-2beta)": 0.035972,
+      "ratio": 1.0,
+      "n_unstable(Re>1e-6)": 2,
+      "nonnormality": 0.0,
+      "max_transient_amp": 403.4288,
+      "t_of_max": 166.794
+    },
+    "beta3.0": {
+      "residual_|F|": 2.2887833992611187e-16,
+      "lambda_u_numeric": 0.004945,
+      "lambda_u_analytic_2g_sigma(-2beta)": 0.004945,
+      "ratio": 1.0,
+      "n_unstable(Re>1e-6)": 2,
+      "nonnormality": 0.0,
+      "max_transient_amp": 403.4288,
+      "t_of_max": 1213.286
+    },
+    "beta4.0": {
+      "residual_|F|": 5.551115123125783e-17,
+      "lambda_u_numeric": 0.000671,
+      "lambda_u_analytic_2g_sigma(-2beta)": 0.000671,
+      "ratio": 1.0,
+      "n_unstable(Re>1e-6)": 2,
+      "nonnormality": 0.0,
+      "max_transient_amp": 55.9361,
+      "t_of_max": 6000.0
+    }
+  },
+  "metastable_lifetime_I": {
+    "beta1.0": {
+      "t_merge_numeric": 22.07000000000065,
+      "t_pred_(1/lambda_u)ln(1/phi0)": 19.317
+    },
+    "beta2.0": {
+      "t_merge_numeric": 126.19000000002765,
+      "t_pred_(1/lambda_u)ln(1/phi0)": 128.019
+    },
+    "beta3.0": {
+      "t_merge_numeric": 854.6599999993678,
+      "t_pred_(1/lambda_u)ln(1/phi0)": 931.232
+    },
+    "beta4.0": {
+      "t_merge_numeric": null,
+      "t_pred_(1/lambda_u)ln(1/phi0)": 6866.212
+    }
+  },
+  "seed": 0
+}

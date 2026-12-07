@@ -1,0 +1,175 @@
+{
+ "model": "gpt2",
+ "context_tokens": [
+  43568,
+  16399,
+  287,
+  9550,
+  11,
+  475,
+  373,
+  407,
+  9431,
+  25,
+  511,
+  9172,
+  379,
+  262,
+  10474,
+  550
+ ],
+ "context_text": "Elizabeth listened in silence, but was not convinced: their behaviour at the assembly had",
+ "layers_hf_index": [
+  1,
+  6,
+  11
+ ],
+ "jacobian_shape": [
+  12288,
+  12288
+ ],
+ "index": "||J J^T - J^T J||_F / ||J||_F^2",
+ "conditions": {
+  "pattern_only_no_mask": {
+   "full_ov": false,
+   "causal_mask": false
+  },
+  "pattern_only_mask": {
+   "full_ov": false,
+   "causal_mask": true
+  },
+  "full_ov_no_mask": {
+   "full_ov": true,
+   "causal_mask": false
+  },
+  "full_ov_mask": {
+   "full_ov": true,
+   "causal_mask": true
+  }
+ },
+ "definitions": {
+  "x": "residual stream entering the block, from the real forward pass on the context",
+  "f": "attention sublayer output before the residual add",
+  "full_ov": "block attention on ln_1(x): c_attn, scaled QK^T, softmax, values, c_proj, biases kept",
+  "pattern_only": "head h pattern (from ln_1(x) via the same Q, K) applied to x's h-th 64-dim slice; W_V = W_O = I, no value/output bias",
+  "precision": "float64"
+ },
+ "table": {
+  "1": {
+   "pattern_only_no_mask": {
+    "index": 0.09851429456847334,
+    "jacobian_fro_norm": 56.19904409625874
+   },
+   "pattern_only_mask": {
+    "index": 0.11210010439981032,
+    "jacobian_fro_norm": 83.13247740698243
+   },
+   "full_ov_no_mask": {
+    "index": 0.10387608847651485,
+    "jacobian_fro_norm": 40.366787775324305
+   },
+   "full_ov_mask": {
+    "index": 0.0867907460258535,
+    "jacobian_fro_norm": 43.034336484430135
+   }
+  },
+  "6": {
+   "pattern_only_no_mask": {
+    "index": 0.38872809747342074,
+    "jacobian_fro_norm": 1136.6774980020925
+   },
+   "pattern_only_mask": {
+    "index": 0.4224863783955668,
+    "jacobian_fro_norm": 972.8095676588894
+   },
+   "full_ov_no_mask": {
+    "index": 0.12222212436039746,
+    "jacobian_fro_norm": 46.27749498225513
+   },
+   "full_ov_mask": {
+    "index": 0.12872652595582224,
+    "jacobian_fro_norm": 32.424978313184994
+   }
+  },
+  "11": {
+   "pattern_only_no_mask": {
+    "index": 0.40688412376756,
+    "jacobian_fro_norm": 243.09728091836885
+   },
+   "pattern_only_mask": {
+    "index": 0.3062998795154806,
+    "jacobian_fro_norm": 142.7989757651181
+   },
+   "full_ov_no_mask": {
+    "index": 0.5332907459640648,
+    "jacobian_fro_norm": 68.42846589370126
+   },
+   "full_ov_mask": {
+    "index": 0.6690627088685779,
+    "jacobian_fro_norm": 87.95048483420308
+   }
+  }
+ },
+ "prediction_checks": {
+  "1": {
+   "P1_pattern_only_no_mask_lowest": false,
+   "P2_mask_raises": {
+    "pattern_only": true,
+    "full_ov": false
+   },
+   "P3_ov_raises": {
+    "no_mask": true,
+    "mask": false
+   }
+  },
+  "6": {
+   "P1_pattern_only_no_mask_lowest": false,
+   "P2_mask_raises": {
+    "pattern_only": true,
+    "full_ov": true
+   },
+   "P3_ov_raises": {
+    "no_mask": false,
+    "mask": false
+   }
+  },
+  "11": {
+   "P1_pattern_only_no_mask_lowest": false,
+   "P2_mask_raises": {
+    "pattern_only": false,
+    "full_ov": true
+   },
+   "P3_ov_raises": {
+    "no_mask": true,
+    "mask": true
+   }
+  }
+ },
+ "sanity_full_ov_mask_vs_hf_max_abs_diff": {
+  "1": 1.648694800238104e-05,
+  "6": 1.125092224274482e-05,
+  "11": 0.000470162070087099
+ },
+ "environment": {
+  "python": "3.14.4",
+  "torch": "2.15.0",
+  "transformers": "5.22.0",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "processor": "arm",
+  "ram_bytes": 34359738368,
+  "torch_threads": 6,
+  "device": "cpu",
+  "dtype": "float32 (distributions computed in float64)",
+  "seed": 0,
+  "git_commit": "a7ff54fa598f147876d6abe0f37e13bd2a253fab",
+  "timestamp_utc": "2026-10-29T22:49:15Z",
+  "model_id": "gpt2",
+  "model_revision": "607a30d783dfa663caf39e06633721c8d4cfcd7e",
+  "n_params": 124439808,
+  "wall_time_s": 149.2
+ }
+}

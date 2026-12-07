@@ -1,0 +1,53 @@
+{
+ "a_nonmixing_eps0.01": {
+  "eps": 0.01,
+  "dobrushin_delta": 1.0,
+  "e(T=10)": 0.0956,
+  "e(T=50)": 0.3935,
+  "e(T=100)": 0.619,
+  "e(T=400)": 0.7556,
+  "T*eps_at_100": 1.0,
+  "slope_loglog_[5,60]": 0.885
+ },
+ "a_nonmixing_eps0.005": {
+  "eps": 0.005,
+  "dobrushin_delta": 1.0,
+  "e(T=10)": 0.0489,
+  "e(T=50)": 0.2216,
+  "e(T=100)": 0.3927,
+  "e(T=400)": 0.7743,
+  "T*eps_at_100": 0.5,
+  "slope_loglog_[5,60]": 0.942
+ },
+ "b_mixing_eps0.01": {
+  "eps_realised": 0.01,
+  "dobrushin_delta": 0.6356,
+  "e(T=400)": 0.00474,
+  "bound_eps/(1-delta)": 0.0274,
+  "slope_loglog_[50,400]": 0.0
+ },
+ "b_mixing_eps0.005": {
+  "eps_realised": 0.005,
+  "dobrushin_delta": 0.6246,
+  "e(T=400)": 0.00195,
+  "bound_eps/(1-delta)": 0.0133,
+  "slope_loglog_[50,400]": 0.0
+ },
+ "c_conserved_sector_mixing_within": {
+  "eps_realised": 0.01,
+  "label_mass_initial": 0.362544,
+  "label_mass_true_T": 0.362544,
+  "label_mass_model_T": 0.362544,
+  "e(T=400)": 0.00404,
+  "e_max": 0.00546,
+  "dobrushin_within_sectors": 0.6916,
+  "dobrushin_whole_chain": 1.0
+ },
+ "c_prime_model_breaks_conservation": {
+  "leak": 0.01,
+  "label_mass_true_T": 0.362544,
+  "label_mass_model_T": 0.499957,
+  "e(T=50)": 0.0874,
+  "e(T=400)": 0.1374
+ }
+}

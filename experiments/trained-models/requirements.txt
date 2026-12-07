@@ -1,0 +1,9 @@
+# Exact pins (Python 3.14). Results JSONs record the versions actually loaded.
+torch==2.15.0
+transformers==5.22.0
+tokenizers==0.23.3
+huggingface_hub==2.4.0
+safetensors==0.8.0
+numpy==2.5.4
+scipy==1.18.1
+matplotlib==3.11.2

@@ -1,0 +1,181 @@
+{
+ "note": "Fano lower bound on the label information carried by the state (Exp 1', Fig. 5a).\n\nFor a binary label l (own vs other value, chance 0.5, H(l) = 1 bit) and a probe\nwith error P_e = 1 - acc, Fano's inequality gives H(l | probe) <= h(P_e), hence\n\n    I(l; state_k) >= I(l; probe_k) >= 1 - h(P_e)   [bits],\n\nh the binary entropy. The probe is a function of the window state, so this is a\nlower bound on the information the state carries about the commitment, per k.\n\nReads outputs/trained-models/exp1b_<model>.json (classes.commitment.accuracy)\nand writes outputs/trained-models/fano_bound.json. Run from the pack root.",
+ "by_model": {
+  "gpt2": {
+   "k": [
+    0,
+    1,
+    2,
+    5,
+    10
+   ],
+   "accuracy": [
+    0.9125,
+    0.55,
+    0.5125,
+    0.475,
+    0.5125
+   ],
+   "fano_bits_lower_bound": [
+    0.5719,
+    0.0072,
+    0.0005,
+    0.0018,
+    0.0005
+   ]
+  },
+  "pythia-160m": {
+   "k": [
+    0,
+    1,
+    2,
+    5,
+    10
+   ],
+   "accuracy": [
+    0.975,
+    0.5875,
+    0.6125,
+    0.475,
+    0.525
+   ],
+   "fano_bits_lower_bound": [
+    0.8313,
+    0.0222,
+    0.0368,
+    0.0018,
+    0.0018
+   ]
+  },
+  "pythia-410m": {
+   "k": [
+    0,
+    1,
+    2,
+    5,
+    10
+   ],
+   "accuracy": [
+    0.95,
+    0.6125,
+    0.5375,
+    0.5375,
+    0.525
+   ],
+   "fano_bits_lower_bound": [
+    0.7136,
+    0.0368,
+    0.0041,
+    0.0041,
+    0.0018
+   ]
+  },
+  "pythia-1b": {
+   "k": [
+    0,
+    1,
+    2,
+    5,
+    10
+   ],
+   "accuracy": [
+    0.9625,
+    0.6,
+    0.5,
+    0.5,
+    0.475
+   ],
+   "fano_bits_lower_bound": [
+    0.7693,
+    0.029,
+    0.0,
+    0.0,
+    0.0018
+   ]
+  },
+  "pythia-1.4b": {
+   "k": [
+    0,
+    1,
+    2,
+    5,
+    10
+   ],
+   "accuracy": [
+    0.95,
+    0.6125,
+    0.6,
+    0.4875,
+    0.5
+   ],
+   "fano_bits_lower_bound": [
+    0.7136,
+    0.0368,
+    0.029,
+    0.0005,
+    0.0
+   ]
+  }
+ },
+ "range_over_models": {
+  "0": {
+   "min": 0.5719,
+   "max": 0.8313
+  },
+  "1": {
+   "min": 0.0072,
+   "max": 0.0368
+  },
+  "2": {
+   "min": 0.0,
+   "max": 0.0368
+  },
+  "5": {
+   "min": 0.0,
+   "max": 0.0041
+  },
+  "10": {
+   "min": 0.0,
+   "max": 0.0018
+  }
+ },
+ "pooled_over_models": {
+  "0": {
+   "accuracy": 0.95,
+   "n": 400,
+   "z_vs_chance": 18.0,
+   "fano_bits_lower_bound": 0.7136
+  },
+  "1": {
+   "accuracy": 0.5925,
+   "n": 400,
+   "z_vs_chance": 3.7,
+   "fano_bits_lower_bound": 0.0248
+  },
+  "2": {
+   "accuracy": 0.5525,
+   "n": 400,
+   "z_vs_chance": 2.1,
+   "fano_bits_lower_bound": 0.008
+  },
+  "5": {
+   "accuracy": 0.495,
+   "n": 400,
+   "z_vs_chance": -0.2,
+   "fano_bits_lower_bound": 0.0001
+  },
+  "10": {
+   "accuracy": 0.5075,
+   "n": 400,
+   "z_vs_chance": 0.3,
+   "fano_bits_lower_bound": 0.0002
+  }
+ },
+ "per_model_se_at_chance": {
+  "gpt2": 0.0559,
+  "pythia-160m": 0.0559,
+  "pythia-410m": 0.0559,
+  "pythia-1b": 0.0559,
+  "pythia-1.4b": 0.0559
+ }
+}

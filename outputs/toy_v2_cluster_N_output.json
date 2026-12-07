@@ -1,0 +1,618 @@
+{
+ "seed": 23,
+ "N": 6,
+ "n": 32,
+ "d3_beta1.0": {
+  "clusters_t0": {
+   "median": 32.0,
+   "min": 31,
+   "max": 32
+  },
+  "clusters_t10": {
+   "median": 1.0,
+   "min": 1,
+   "max": 2
+  },
+  "clusters_t50": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t100": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t200": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t400": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "n_runs_reaching_consensus": 6,
+  "t_consensus_median": 8.0,
+  "t_consensus_range": [
+   6.0,
+   13.0
+  ],
+  "mean_self_attention_A_ii_t0": 0.0699
+ },
+ "d3_beta3.0": {
+  "clusters_t0": {
+   "median": 32.0,
+   "min": 31,
+   "max": 32
+  },
+  "clusters_t10": {
+   "median": 2.0,
+   "min": 1,
+   "max": 3
+  },
+  "clusters_t50": {
+   "median": 2.0,
+   "min": 1,
+   "max": 2
+  },
+  "clusters_t100": {
+   "median": 1.0,
+   "min": 1,
+   "max": 2
+  },
+  "clusters_t200": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t400": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "n_runs_reaching_consensus": 6,
+  "t_consensus_median": 70.5,
+  "t_consensus_range": [
+   9.0,
+   111.0
+  ],
+  "mean_self_attention_A_ii_t0": 0.1703
+ },
+ "d3_beta6.0": {
+  "clusters_t0": {
+   "median": 32.0,
+   "min": 31,
+   "max": 32
+  },
+  "clusters_t10": {
+   "median": 4.0,
+   "min": 3,
+   "max": 5
+  },
+  "clusters_t50": {
+   "median": 2.5,
+   "min": 2,
+   "max": 3
+  },
+  "clusters_t100": {
+   "median": 2.0,
+   "min": 2,
+   "max": 3
+  },
+  "clusters_t200": {
+   "median": 2.0,
+   "min": 2,
+   "max": 3
+  },
+  "clusters_t400": {
+   "median": 2.0,
+   "min": 2,
+   "max": 2
+  },
+  "n_runs_reaching_consensus": 0,
+  "t_consensus_median": null,
+  "t_consensus_range": null,
+  "mean_self_attention_A_ii_t0": 0.3088
+ },
+ "d3_beta9.0": {
+  "clusters_t0": {
+   "median": 32.0,
+   "min": 31,
+   "max": 32
+  },
+  "clusters_t10": {
+   "median": 5.0,
+   "min": 5,
+   "max": 6
+  },
+  "clusters_t50": {
+   "median": 3.5,
+   "min": 3,
+   "max": 4
+  },
+  "clusters_t100": {
+   "median": 3.5,
+   "min": 3,
+   "max": 4
+  },
+  "clusters_t200": {
+   "median": 3.0,
+   "min": 3,
+   "max": 4
+  },
+  "clusters_t400": {
+   "median": 3.0,
+   "min": 2,
+   "max": 3
+  },
+  "n_runs_reaching_consensus": 0,
+  "t_consensus_median": null,
+  "t_consensus_range": null,
+  "mean_self_attention_A_ii_t0": 0.4025
+ },
+ "d8_beta1.0": {
+  "clusters_t0": {
+   "median": 32.0,
+   "min": 32,
+   "max": 32
+  },
+  "clusters_t10": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t50": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t100": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t200": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t400": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "n_runs_reaching_consensus": 6,
+  "t_consensus_median": 6.0,
+  "t_consensus_range": [
+   6.0,
+   7.0
+  ],
+  "mean_self_attention_A_ii_t0": 0.0765
+ },
+ "d8_beta3.0": {
+  "clusters_t0": {
+   "median": 32.0,
+   "min": 32,
+   "max": 32
+  },
+  "clusters_t10": {
+   "median": 1.0,
+   "min": 1,
+   "max": 3
+  },
+  "clusters_t50": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t100": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t200": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t400": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "n_runs_reaching_consensus": 6,
+  "t_consensus_median": 8.5,
+  "t_consensus_range": [
+   7.0,
+   14.0
+  ],
+  "mean_self_attention_A_ii_t0": 0.2852
+ },
+ "d8_beta6.0": {
+  "clusters_t0": {
+   "median": 32.0,
+   "min": 32,
+   "max": 32
+  },
+  "clusters_t10": {
+   "median": 6.0,
+   "min": 3,
+   "max": 7
+  },
+  "clusters_t50": {
+   "median": 2.0,
+   "min": 2,
+   "max": 3
+  },
+  "clusters_t100": {
+   "median": 2.0,
+   "min": 2,
+   "max": 3
+  },
+  "clusters_t200": {
+   "median": 2.0,
+   "min": 2,
+   "max": 2
+  },
+  "clusters_t400": {
+   "median": 2.0,
+   "min": 2,
+   "max": 2
+  },
+  "n_runs_reaching_consensus": 0,
+  "t_consensus_median": null,
+  "t_consensus_range": null,
+  "mean_self_attention_A_ii_t0": 0.6804
+ },
+ "d8_beta9.0": {
+  "clusters_t0": {
+   "median": 32.0,
+   "min": 32,
+   "max": 32
+  },
+  "clusters_t10": {
+   "median": 13.0,
+   "min": 10,
+   "max": 16
+  },
+  "clusters_t50": {
+   "median": 5.5,
+   "min": 5,
+   "max": 6
+  },
+  "clusters_t100": {
+   "median": 4.5,
+   "min": 4,
+   "max": 6
+  },
+  "clusters_t200": {
+   "median": 4.0,
+   "min": 3,
+   "max": 5
+  },
+  "clusters_t400": {
+   "median": 3.0,
+   "min": 2,
+   "max": 5
+  },
+  "n_runs_reaching_consensus": 0,
+  "t_consensus_median": null,
+  "t_consensus_range": null,
+  "mean_self_attention_A_ii_t0": 0.8682
+ },
+ "d32_beta1.0": {
+  "clusters_t0": {
+   "median": 32.0,
+   "min": 32,
+   "max": 32
+  },
+  "clusters_t10": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t50": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t100": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t200": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t400": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "n_runs_reaching_consensus": 6,
+  "t_consensus_median": 6.0,
+  "t_consensus_range": [
+   6.0,
+   6.0
+  ],
+  "mean_self_attention_A_ii_t0": 0.0796
+ },
+ "d32_beta3.0": {
+  "clusters_t0": {
+   "median": 32.0,
+   "min": 32,
+   "max": 32
+  },
+  "clusters_t10": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t50": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t100": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t200": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t400": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "n_runs_reaching_consensus": 6,
+  "t_consensus_median": 7.0,
+  "t_consensus_range": [
+   6.0,
+   7.0
+  ],
+  "mean_self_attention_A_ii_t0": 0.3636
+ },
+ "d32_beta6.0": {
+  "clusters_t0": {
+   "median": 32.0,
+   "min": 32,
+   "max": 32
+  },
+  "clusters_t10": {
+   "median": 18.5,
+   "min": 10,
+   "max": 20
+  },
+  "clusters_t50": {
+   "median": 1.0,
+   "min": 1,
+   "max": 2
+  },
+  "clusters_t100": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t200": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t400": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "n_runs_reaching_consensus": 6,
+  "t_consensus_median": 20.5,
+  "t_consensus_range": [
+   14.0,
+   58.0
+  ],
+  "mean_self_attention_A_ii_t0": 0.8826
+ },
+ "d32_beta9.0": {
+  "clusters_t0": {
+   "median": 32.0,
+   "min": 32,
+   "max": 32
+  },
+  "clusters_t10": {
+   "median": 32.0,
+   "min": 31,
+   "max": 32
+  },
+  "clusters_t50": {
+   "median": 14.5,
+   "min": 12,
+   "max": 17
+  },
+  "clusters_t100": {
+   "median": 5.5,
+   "min": 4,
+   "max": 7
+  },
+  "clusters_t200": {
+   "median": 3.5,
+   "min": 1,
+   "max": 5
+  },
+  "clusters_t400": {
+   "median": 2.5,
+   "min": 1,
+   "max": 4
+  },
+  "n_runs_reaching_consensus": 1,
+  "t_consensus_median": 196.0,
+  "t_consensus_range": [
+   196.0,
+   196.0
+  ],
+  "mean_self_attention_A_ii_t0": 0.9887
+ },
+ "d128_beta1.0": {
+  "clusters_t0": {
+   "median": 32.0,
+   "min": 32,
+   "max": 32
+  },
+  "clusters_t10": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t50": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t100": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t200": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t400": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "n_runs_reaching_consensus": 6,
+  "t_consensus_median": 6.0,
+  "t_consensus_range": [
+   6.0,
+   6.0
+  ],
+  "mean_self_attention_A_ii_t0": 0.08
+ },
+ "d128_beta3.0": {
+  "clusters_t0": {
+   "median": 32.0,
+   "min": 32,
+   "max": 32
+  },
+  "clusters_t10": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t50": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t100": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t200": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t400": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "n_runs_reaching_consensus": 6,
+  "t_consensus_median": 6.0,
+  "t_consensus_range": [
+   6.0,
+   6.0
+  ],
+  "mean_self_attention_A_ii_t0": 0.3865
+ },
+ "d128_beta6.0": {
+  "clusters_t0": {
+   "median": 32.0,
+   "min": 32,
+   "max": 32
+  },
+  "clusters_t10": {
+   "median": 32.0,
+   "min": 32,
+   "max": 32
+  },
+  "clusters_t50": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t100": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t200": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "clusters_t400": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "n_runs_reaching_consensus": 6,
+  "t_consensus_median": 15.0,
+  "t_consensus_range": [
+   15.0,
+   16.0
+  ],
+  "mean_self_attention_A_ii_t0": 0.9187
+ },
+ "d128_beta9.0": {
+  "clusters_t0": {
+   "median": 32.0,
+   "min": 32,
+   "max": 32
+  },
+  "clusters_t10": {
+   "median": 32.0,
+   "min": 32,
+   "max": 32
+  },
+  "clusters_t50": {
+   "median": 31.5,
+   "min": 31,
+   "max": 32
+  },
+  "clusters_t100": {
+   "median": 18.5,
+   "min": 13,
+   "max": 21
+  },
+  "clusters_t200": {
+   "median": 1.0,
+   "min": 1,
+   "max": 2
+  },
+  "clusters_t400": {
+   "median": 1.0,
+   "min": 1,
+   "max": 1
+  },
+  "n_runs_reaching_consensus": 6,
+  "t_consensus_median": 173.0,
+  "t_consensus_range": [
+   140.0,
+   226.0
+  ],
+  "mean_self_attention_A_ii_t0": 0.9948
+ },
+ "runtime_s": 229.6
+}

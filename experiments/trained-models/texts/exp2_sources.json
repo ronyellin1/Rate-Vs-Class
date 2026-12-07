@@ -1,0 +1,53 @@
+{
+ "sources": [
+  {
+   "gutenberg_id": 1342,
+   "title": "Pride and Prejudice (Austen)",
+   "url": "https://www.gutenberg.org/cache/epub/1342/pg1342.txt",
+   "sha256": "3f6bb9d6f78e0293b56acd4714dd68cb7d6d1d293402031ce9d5a216bcaf9d75",
+   "candidates": 514,
+   "taken": 20
+  },
+  {
+   "gutenberg_id": 2701,
+   "title": "Moby Dick (Melville)",
+   "url": "https://www.gutenberg.org/cache/epub/2701/pg2701.txt",
+   "sha256": "b5e88b71a1cda068e9ab1d94344c9d932338ba6da1a66def97a1aecd9cfcc87d",
+   "candidates": 846,
+   "taken": 20
+  },
+  {
+   "gutenberg_id": 98,
+   "title": "A Tale of Two Cities (Dickens)",
+   "url": "https://www.gutenberg.org/cache/epub/98/pg98.txt",
+   "sha256": "d54c2b80d40a40b982cd88852c6180bb944d95acdb028af3d0e01a1750681784",
+   "candidates": 602,
+   "taken": 20
+  },
+  {
+   "gutenberg_id": 1661,
+   "title": "The Adventures of Sherlock Holmes (Doyle)",
+   "url": "https://www.gutenberg.org/cache/epub/1661/pg1661.txt",
+   "sha256": "922e2a12ccb43a4c9544c260b2166c6ad2097aeb5957faeee113f173bb857cd0",
+   "candidates": 447,
+   "taken": 20
+  },
+  {
+   "gutenberg_id": 1228,
+   "title": "On the Origin of Species (Darwin)",
+   "url": "https://www.gutenberg.org/cache/epub/1228/pg1228.txt",
+   "sha256": "362142cb7c6f90850477520cfe2a62fe423ae92ea8eb6d9cd8b30ddb39de60b9",
+   "candidates": 472,
+   "taken": 20
+  }
+ ],
+ "per_book": 20,
+ "min_words": 160,
+ "skip_fraction": 0.05,
+ "n_passages": 100,
+ "min_tokens": {
+  "gpt2": 192,
+  "EleutherAI/pythia-160m": 188,
+  "openai-gpt": 186
+ }
+}

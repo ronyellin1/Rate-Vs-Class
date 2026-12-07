@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.aux
+*.log
+*.out
+*.toc
+.DS_Store
+# model weights and caches
+*.pt
+*.bin
+*.safetensors
+hf_cache/
+.cache/

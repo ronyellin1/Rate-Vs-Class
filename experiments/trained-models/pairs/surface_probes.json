@@ -1,0 +1,8 @@
+{
+ "_doc": "Exp 1' (exp1b) surface probes, approved list from experiments/IDE-TASK-exp1b-sliding-window.md §3. Targets are the slot values of templates.json, scored as the first token of ' ' + value.",
+ "S1": "The house was",
+ "S3": "The wall's",
+ "S5": "It happened on",
+ "S6": "It was a",
+ "S8": "They asked"
+}

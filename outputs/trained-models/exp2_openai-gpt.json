@@ -1,0 +1,124 @@
+{
+ "model": "openai-gpt",
+ "norm_placement": "post-LN",
+ "n_layers": 12,
+ "n_passages": 100,
+ "n_tokens_per_passage": 128,
+ "positions_averaged": "1 .. N_TOKENS-1 (position 0 excluded)",
+ "layer_index": "0 = embedding output, l = output of block l (read with block hooks, before any final LN)",
+ "norm_by_layer": [
+  2.336872336303408,
+  10.235193184049184,
+  16.394291434795104,
+  20.411631154549426,
+  21.521530453330715,
+  18.155044814425484,
+  17.301894845110315,
+  17.0632330060143,
+  16.176865810344733,
+  17.147464721513252,
+  17.267506306832896,
+  18.16515820082519,
+  19.32743824147975
+ ],
+ "norm_by_layer_std_over_passages": [
+  0.04967275762225728,
+  0.18142943746878865,
+  0.12981490266775295,
+  0.18637850366975195,
+  0.15344718739404753,
+  0.1358593021177199,
+  0.182238076512296,
+  0.12122798293612894,
+  0.19028389658729836,
+  0.21379372026004004,
+  0.30946053922225575,
+  0.30610263302393415,
+  0.6325640668704826
+ ],
+ "raw_per_layer_ratios": [
+  4.379868350121244,
+  1.6017569126437627,
+  1.2450450350801958,
+  1.054375825742565,
+  0.8435759182551895,
+  0.95300755365598,
+  0.9862060288059453,
+  0.9480539710524291,
+  1.0599991940681022,
+  1.007000544236084,
+  1.0519850335098522,
+  1.0639840307364767
+ ],
+ "middle_layer_raw_ratio": {
+  "median": 1.007000544236084,
+  "mean": 1.016583233822927,
+  "min": 0.8435759182551895,
+  "max": 1.2450450350801958,
+  "steps": "l = 3 .. N-1"
+ },
+ "fit_layers": [
+  2,
+  11
+ ],
+ "fits": {
+  "layers": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "exponential": {
+   "per_layer_ratio": 0.9894871316045423,
+   "r2_log": 0.1209993574398267,
+   "r2_raw": 0.1297459920369025,
+   "nonlinear_raw_fit": {
+    "per_layer_ratio": 0.9885102936658378,
+    "r2_raw": 0.13221817254577695,
+    "aic": 12.433744158625364
+   }
+  },
+  "linear": {
+   "slope": -0.20675515484951823,
+   "intercept": 19.30437058129601,
+   "r2_raw": 0.13167530628654,
+   "aic": 12.439997994669536
+  },
+  "better_by_aic": "exponential",
+  "aic_note": "both fits have k=2 and are scored on the raw norm; the exponential AIC uses the nonlinear raw-scale fit"
+ },
+ "decision": {
+  "statistic": "exp(slope) of log norm vs layer, least squares over layers 2 .. N-1",
+  "per_layer_ratio": 0.9894871316045423,
+  "rule": "within [0.99, 1.01]",
+  "met": false
+ },
+ "environment": {
+  "python": "3.14.4",
+  "torch": "2.15.0",
+  "transformers": "5.22.0",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "processor": "arm",
+  "ram_bytes": 34359738368,
+  "torch_threads": 6,
+  "device": "cpu",
+  "dtype": "float32 (distributions computed in float64)",
+  "seed": 0,
+  "git_commit": "0a06765ecb5268e2cc093c32bbacdd7f1dafb4c8",
+  "timestamp_utc": "2026-10-29T21:16:45Z",
+  "model_id": "openai-gpt",
+  "model_revision": "1e0d4f3028acbffb47fe933cea64619c5ec1a002",
+  "n_params": 116534784,
+  "wall_time_s": 8.9
+ }
+}

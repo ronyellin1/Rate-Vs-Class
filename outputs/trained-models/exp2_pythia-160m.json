@@ -1,0 +1,124 @@
+{
+ "model": "EleutherAI/pythia-160m",
+ "norm_placement": "pre-LN",
+ "n_layers": 12,
+ "n_passages": 100,
+ "n_tokens_per_passage": 128,
+ "positions_averaged": "1 .. N_TOKENS-1 (position 0 excluded)",
+ "layer_index": "0 = embedding output, l = output of block l (read with block hooks, before any final LN)",
+ "norm_by_layer": [
+  0.7004239737050022,
+  9.15227665800645,
+  11.991600597314408,
+  14.318311611505045,
+  16.4083207868752,
+  17.12145758070579,
+  18.80068894523517,
+  20.50438338058482,
+  25.499588118003274,
+  26.341399878039525,
+  29.26898141185852,
+  31.71109815240399,
+  125.16263583472436
+ ],
+ "norm_by_layer_std_over_passages": [
+  0.009384136557267032,
+  0.14783947481002455,
+  0.1902305158204731,
+  0.2782780400845865,
+  0.4245044535129834,
+  0.43424926361946625,
+  0.4835828833618102,
+  0.4437480365838896,
+  0.484263907960331,
+  0.6309318381201655,
+  0.6900669593154377,
+  0.6275022282091439,
+  4.262292214591454
+ ],
+ "raw_per_layer_ratios": [
+  13.066766703592469,
+  1.31023143698613,
+  1.194028394734204,
+  1.1459675716018636,
+  1.0434618997942202,
+  1.0980775939556517,
+  1.0906187236176488,
+  1.2436164328720225,
+  1.0330127591136231,
+  1.1111399374131092,
+  1.0834370252309509,
+  3.946966302875761
+ ],
+ "middle_layer_raw_ratio": {
+  "median": 1.0980775939556517,
+  "mean": 1.1159289264814773,
+  "min": 1.0330127591136231,
+  "max": 1.2436164328720225,
+  "steps": "l = 3 .. N-1"
+ },
+ "fit_layers": [
+  2,
+  11
+ ],
+ "fits": {
+  "layers": [
+   2,
+   3,
+   4,
+   5,
+   6,
+   7,
+   8,
+   9,
+   10,
+   11
+  ],
+  "exponential": {
+   "per_layer_ratio": 1.1112530834867225,
+   "r2_log": 0.9851173904071486,
+   "r2_raw": 0.985020334388846,
+   "nonlinear_raw_fit": {
+    "per_layer_ratio": 1.1088735662276912,
+    "r2_raw": 0.985414714838142,
+    "aic": -1.4262095369972876
+   }
+  },
+  "linear": {
+   "slope": 2.173537261220268,
+   "intercept": 7.068590848320831,
+   "r2_raw": 0.978048381192318,
+   "aic": 2.662067780325274
+  },
+  "better_by_aic": "exponential",
+  "aic_note": "both fits have k=2 and are scored on the raw norm; the exponential AIC uses the nonlinear raw-scale fit"
+ },
+ "decision": {
+  "statistic": "exp(slope) of log norm vs layer, least squares over layers 2 .. N-1",
+  "per_layer_ratio": 1.1112530834867225,
+  "rule": ">= 1.02",
+  "met": true
+ },
+ "environment": {
+  "python": "3.14.4",
+  "torch": "2.15.0",
+  "transformers": "5.22.0",
+  "numpy": "2.5.4",
+  "scipy": "1.18.1",
+  "matplotlib": "3.11.2",
+  "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+  "machine": "arm64",
+  "processor": "arm",
+  "ram_bytes": 34359738368,
+  "torch_threads": 6,
+  "device": "cpu",
+  "dtype": "float32 (distributions computed in float64)",
+  "seed": 0,
+  "git_commit": "0a06765ecb5268e2cc093c32bbacdd7f1dafb4c8",
+  "timestamp_utc": "2026-10-29T21:16:18Z",
+  "model_id": "EleutherAI/pythia-160m",
+  "model_revision": null,
+  "n_params": 162322944,
+  "wall_time_s": 6.64
+ }
+}

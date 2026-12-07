@@ -1,0 +1,204 @@
+{
+ "A_nonnormality_N12": {
+  "random_beta0.5": {
+   "V=I,nomask": {
+    "mean": 0.0204,
+    "std": 0.005,
+    "min": 0.0116,
+    "max": 0.028
+   },
+   "Vrand,nomask": {
+    "mean": 0.2036,
+    "std": 0.125,
+    "min": 0.0387,
+    "max": 0.5056
+   },
+   "V=I,mask": {
+    "mean": 0.2515,
+    "std": 0.0291,
+    "min": 0.2082,
+    "max": 0.2889
+   },
+   "Vrand,mask": {
+    "mean": 0.269,
+    "std": 0.0742,
+    "min": 0.1544,
+    "max": 0.4664
+   }
+  },
+  "random_beta2.0": {
+   "V=I,nomask": {
+    "mean": 0.0323,
+    "std": 0.0057,
+    "min": 0.0219,
+    "max": 0.0406
+   },
+   "Vrand,nomask": {
+    "mean": 0.1492,
+    "std": 0.0448,
+    "min": 0.0752,
+    "max": 0.2148
+   },
+   "V=I,mask": {
+    "mean": 0.1928,
+    "std": 0.014,
+    "min": 0.1711,
+    "max": 0.213
+   },
+   "Vrand,mask": {
+    "mean": 0.173,
+    "std": 0.0342,
+    "min": 0.0934,
+    "max": 0.2109
+   }
+  },
+  "random_beta5.0": {
+   "V=I,nomask": {
+    "mean": 0.0427,
+    "std": 0.007,
+    "min": 0.0279,
+    "max": 0.0541
+   },
+   "Vrand,nomask": {
+    "mean": 0.1485,
+    "std": 0.041,
+    "min": 0.0817,
+    "max": 0.2285
+   },
+   "V=I,mask": {
+    "mean": 0.1827,
+    "std": 0.0119,
+    "min": 0.1682,
+    "max": 0.2077
+   },
+   "Vrand,mask": {
+    "mean": 0.1498,
+    "std": 0.0321,
+    "min": 0.1074,
+    "max": 0.21
+   }
+  },
+  "plateau_beta0.5": {
+   "V=I,nomask": {
+    "mean": 0.0079,
+    "std": 0.0033,
+    "min": 0.0012,
+    "max": 0.0125
+   },
+   "Vrand,nomask": {
+    "mean": 0.1039,
+    "std": 0.0637,
+    "min": 0.007,
+    "max": 0.2009
+   },
+   "V=I,mask": {
+    "mean": 0.1582,
+    "std": 0.0578,
+    "min": 0.0784,
+    "max": 0.269
+   },
+   "Vrand,mask": {
+    "mean": 0.1769,
+    "std": 0.0887,
+    "min": 0.0334,
+    "max": 0.2916
+   }
+  },
+  "plateau_beta2.0": {
+   "V=I,nomask": {
+    "mean": 0.004,
+    "std": 0.0024,
+    "min": 0.0,
+    "max": 0.008
+   },
+   "Vrand,nomask": {
+    "mean": 0.0568,
+    "std": 0.0361,
+    "min": 0.0095,
+    "max": 0.1193
+   },
+   "V=I,mask": {
+    "mean": 0.0697,
+    "std": 0.0163,
+    "min": 0.0433,
+    "max": 0.0897
+   },
+   "Vrand,mask": {
+    "mean": 0.1264,
+    "std": 0.0469,
+    "min": 0.0638,
+    "max": 0.207
+   }
+  },
+  "plateau_beta5.0": {
+   "V=I,nomask": {
+    "mean": 0.0006,
+    "std": 0.001,
+    "min": 0.0,
+    "max": 0.0035
+   },
+   "Vrand,nomask": {
+    "mean": 0.0431,
+    "std": 0.0327,
+    "min": 0.009,
+    "max": 0.1148
+   },
+   "V=I,mask": {
+    "mean": 0.0545,
+    "std": 0.0077,
+    "min": 0.0417,
+    "max": 0.0651
+   },
+   "Vrand,mask": {
+    "mean": 0.101,
+    "std": 0.0604,
+    "min": 0.0135,
+    "max": 0.2212
+   }
+  }
+ },
+ "B_robustness_Nr10_eps0.001": {
+  "U_beta1.0": {
+   "abs_amplification_T12_mean": 199731.565,
+   "abs_amplification_T12_max": 372186.542,
+   "angular_amplification_T12_mean": 2.3681,
+   "angular_amplification_T12_max": 4.8622,
+   "final_mean_angle_rad_mean": 0.0003034271595130911
+  },
+  "C_beta1.0": {
+   "abs_amplification_T12_mean": 8.026,
+   "abs_amplification_T12_max": 15.708,
+   "angular_amplification_T12_mean": 1.2331,
+   "angular_amplification_T12_max": 3.1532,
+   "final_mean_angle_rad_mean": 0.00015488269281736878
+  },
+  "I_beta1.0": {
+   "abs_amplification_T12_mean": 0.793,
+   "abs_amplification_T12_max": 1.965,
+   "angular_amplification_T12_mean": 0.8902,
+   "angular_amplification_T12_max": 2.2277,
+   "final_mean_angle_rad_mean": 0.00011335768311338395
+  },
+  "U_beta5.0": {
+   "abs_amplification_T12_mean": 6645654.176,
+   "abs_amplification_T12_max": 33306009.201,
+   "angular_amplification_T12_mean": 13.6274,
+   "angular_amplification_T12_max": 60.7999,
+   "final_mean_angle_rad_mean": 0.0016462223777623797
+  },
+  "C_beta5.0": {
+   "abs_amplification_T12_mean": 17.497,
+   "abs_amplification_T12_max": 26.484,
+   "angular_amplification_T12_mean": 1.5306,
+   "angular_amplification_T12_max": 2.6081,
+   "final_mean_angle_rad_mean": 0.00019547539169084124
+  },
+  "I_beta5.0": {
+   "abs_amplification_T12_mean": 8.048,
+   "abs_amplification_T12_max": 67.019,
+   "angular_amplification_T12_mean": 5.8787,
+   "angular_amplification_T12_max": 46.5965,
+   "final_mean_angle_rad_mean": 0.0007506167127793764
+  }
+ }
+}

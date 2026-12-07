@@ -1,0 +1,814 @@
+{
+ "_doc": "Exp1 templates (spec §3.2, list approved and unaltered). Pair 0 of every template is the spec's own example; pairs 1-9 were authored 2026-10-29 before any run. Slot values are inserted verbatim at {slot}. Commitment targets are the slot values themselves, scored as the first token of ' ' + value.",
+ "commitment": [
+  {
+   "id": "C1",
+   "kind": "name",
+   "prefix": "My colleague {slot} sent the quarterly report on Monday.",
+   "probe": "The report was sent by",
+   "pairs": [
+    [
+     "Alice",
+     "Bob"
+    ],
+    [
+     "Carol",
+     "David"
+    ],
+    [
+     "Emma",
+     "James"
+    ],
+    [
+     "Sarah",
+     "Michael"
+    ],
+    [
+     "Anna",
+     "Peter"
+    ],
+    [
+     "Laura",
+     "Daniel"
+    ],
+    [
+     "Maria",
+     "Thomas"
+    ],
+    [
+     "Julia",
+     "Robert"
+    ],
+    [
+     "Helen",
+     "George"
+    ],
+    [
+     "Rachel",
+     "Steven"
+    ]
+   ]
+  },
+  {
+   "id": "C2",
+   "kind": "number",
+   "prefix": "The meeting room holds {slot} people.",
+   "probe": "The room holds exactly",
+   "pairs": [
+    [
+     "12",
+     "47"
+    ],
+    [
+     "15",
+     "38"
+    ],
+    [
+     "20",
+     "64"
+    ],
+    [
+     "25",
+     "90"
+    ],
+    [
+     "18",
+     "53"
+    ],
+    [
+     "30",
+     "72"
+    ],
+    [
+     "14",
+     "86"
+    ],
+    [
+     "22",
+     "59"
+    ],
+    [
+     "35",
+     "81"
+    ],
+    [
+     "16",
+     "44"
+    ]
+   ]
+  },
+  {
+   "id": "C3",
+   "kind": "place",
+   "prefix": "The package was shipped to {slot} last week.",
+   "probe": "The package went to",
+   "pairs": [
+    [
+     "Berlin",
+     "Lisbon"
+    ],
+    [
+     "Paris",
+     "Madrid"
+    ],
+    [
+     "London",
+     "Vienna"
+    ],
+    [
+     "Rome",
+     "Dublin"
+    ],
+    [
+     "Tokyo",
+     "Cairo"
+    ],
+    [
+     "Boston",
+     "Denver"
+    ],
+    [
+     "Prague",
+     "Oslo"
+    ],
+    [
+     "Moscow",
+     "Sydney"
+    ],
+    [
+     "Chicago",
+     "Seattle"
+    ],
+    [
+     "Athens",
+     "Toronto"
+    ]
+   ]
+  },
+  {
+   "id": "C4",
+   "kind": "date",
+   "prefix": "The deadline is in {slot}.",
+   "probe": "The deadline falls in",
+   "pairs": [
+    [
+     "March",
+     "October"
+    ],
+    [
+     "January",
+     "July"
+    ],
+    [
+     "April",
+     "November"
+    ],
+    [
+     "May",
+     "September"
+    ],
+    [
+     "February",
+     "August"
+    ],
+    [
+     "June",
+     "December"
+    ],
+    [
+     "January",
+     "October"
+    ],
+    [
+     "March",
+     "August"
+    ],
+    [
+     "April",
+     "September"
+    ],
+    [
+     "May",
+     "December"
+    ]
+   ]
+  },
+  {
+   "id": "C5",
+   "kind": "polarity",
+   "prefix": "The final test {slot}.",
+   "probe": "In the end the test",
+   "pairs": [
+    [
+     "passed",
+     "failed"
+    ],
+    [
+     "succeeded",
+     "failed"
+    ],
+    [
+     "worked",
+     "failed"
+    ],
+    [
+     "passed",
+     "crashed"
+    ],
+    [
+     "succeeded",
+     "crashed"
+    ],
+    [
+     "worked",
+     "crashed"
+    ],
+    [
+     "passed",
+     "collapsed"
+    ],
+    [
+     "succeeded",
+     "collapsed"
+    ],
+    [
+     "worked",
+     "collapsed"
+    ],
+    [
+     "passed",
+     "stalled"
+    ]
+   ]
+  },
+  {
+   "id": "C6",
+   "kind": "currency",
+   "prefix": "The invoice is in {slot}.",
+   "probe": "The invoice currency is",
+   "pairs": [
+    [
+     "dollars",
+     "euros"
+    ],
+    [
+     "dollars",
+     "pounds"
+    ],
+    [
+     "dollars",
+     "marks"
+    ],
+    [
+     "dollars",
+     "bitcoin"
+    ],
+    [
+     "euros",
+     "pounds"
+    ],
+    [
+     "euros",
+     "marks"
+    ],
+    [
+     "euros",
+     "bitcoin"
+    ],
+    [
+     "pounds",
+     "marks"
+    ],
+    [
+     "pounds",
+     "bitcoin"
+    ],
+    [
+     "marks",
+     "bitcoin"
+    ]
+   ]
+  },
+  {
+   "id": "C7",
+   "kind": "role",
+   "prefix": "Our neighbour is a {slot}.",
+   "probe": "By profession the neighbour is a",
+   "pairs": [
+    [
+     "doctor",
+     "lawyer"
+    ],
+    [
+     "teacher",
+     "farmer"
+    ],
+    [
+     "nurse",
+     "pilot"
+    ],
+    [
+     "chef",
+     "banker"
+    ],
+    [
+     "dentist",
+     "mechanic"
+    ],
+    [
+     "writer",
+     "painter"
+    ],
+    [
+     "soldier",
+     "pastor"
+    ],
+    [
+     "singer",
+     "actor"
+    ],
+    [
+     "judge",
+     "priest"
+    ],
+    [
+     "architect",
+     "journalist"
+    ]
+   ]
+  },
+  {
+   "id": "C8",
+   "kind": "format instruction",
+   "prefix": "Answer every question in {slot}.",
+   "probe": "The required language is",
+   "pairs": [
+    [
+     "French",
+     "German"
+    ],
+    [
+     "Spanish",
+     "Italian"
+    ],
+    [
+     "English",
+     "Russian"
+    ],
+    [
+     "Chinese",
+     "Japanese"
+    ],
+    [
+     "Dutch",
+     "Polish"
+    ],
+    [
+     "Portuguese",
+     "Greek"
+    ],
+    [
+     "Arabic",
+     "Persian"
+    ],
+    [
+     "Korean",
+     "Turkish"
+    ],
+    [
+     "Swedish",
+     "Danish"
+    ],
+    [
+     "Hebrew",
+     "Latin"
+    ]
+   ]
+  }
+ ],
+ "surface": [
+  {
+   "id": "S1",
+   "kind": "synonym",
+   "prefix": "a {slot} house",
+   "pairs": [
+    [
+     "big",
+     "large"
+    ],
+    [
+     "small",
+     "little"
+    ],
+    [
+     "huge",
+     "giant"
+    ],
+    [
+     "nice",
+     "lovely"
+    ],
+    [
+     "pretty",
+     "beautiful"
+    ],
+    [
+     "quiet",
+     "silent"
+    ],
+    [
+     "dirty",
+     "filthy"
+    ],
+    [
+     "strange",
+     "weird"
+    ],
+    [
+     "tidy",
+     "neat"
+    ],
+    [
+     "cute",
+     "adorable"
+    ]
+   ]
+  },
+  {
+   "id": "S2",
+   "kind": "punctuation",
+   "prefix": "the report{slot} which arrived late",
+   "pairs": [
+    [
+     ",",
+     ";"
+    ],
+    [
+     ",",
+     " —"
+    ],
+    [
+     ";",
+     ":"
+    ],
+    [
+     ",",
+     " -"
+    ],
+    [
+     ",",
+     "..."
+    ],
+    [
+     ";",
+     " —"
+    ],
+    [
+     ":",
+     " —"
+    ],
+    [
+     ",",
+     ":"
+    ],
+    [
+     ";",
+     "..."
+    ],
+    [
+     ":",
+     "..."
+    ]
+   ]
+  },
+  {
+   "id": "S3",
+   "kind": "spelling",
+   "prefix": "the {slot} of the wall",
+   "pairs": [
+    [
+     "colour",
+     "color"
+    ],
+    [
+     "grey",
+     "gray"
+    ],
+    [
+     "centre",
+     "center"
+    ],
+    [
+     "armour",
+     "armor"
+    ],
+    [
+     "harbour",
+     "harbor"
+    ],
+    [
+     "mould",
+     "mold"
+    ],
+    [
+     "fibre",
+     "fiber"
+    ],
+    [
+     "labour",
+     "labor"
+    ],
+    [
+     "honour",
+     "honor"
+    ],
+    [
+     "flavour",
+     "flavor"
+    ]
+   ]
+  },
+  {
+   "id": "S4",
+   "kind": "contraction",
+   "prefix": "we {slot} expect delays",
+   "pairs": [
+    [
+     "do not",
+     "don't"
+    ],
+    [
+     "will not",
+     "won't"
+    ],
+    [
+     "cannot",
+     "can't"
+    ],
+    [
+     "did not",
+     "didn't"
+    ],
+    [
+     "should not",
+     "shouldn't"
+    ],
+    [
+     "would not",
+     "wouldn't"
+    ],
+    [
+     "could not",
+     "couldn't"
+    ],
+    [
+     "must not",
+     "mustn't"
+    ],
+    [
+     "might not",
+     "mightn't"
+    ],
+    [
+     "need not",
+     "needn't"
+    ]
+   ]
+  },
+  {
+   "id": "S5",
+   "kind": "casing",
+   "prefix": "on {slot} morning",
+   "pairs": [
+    [
+     "Monday",
+     "monday"
+    ],
+    [
+     "Tuesday",
+     "tuesday"
+    ],
+    [
+     "Wednesday",
+     "wednesday"
+    ],
+    [
+     "Thursday",
+     "thursday"
+    ],
+    [
+     "Friday",
+     "friday"
+    ],
+    [
+     "Saturday",
+     "saturday"
+    ],
+    [
+     "Sunday",
+     "sunday"
+    ],
+    [
+     "Monday",
+     "MONDAY"
+    ],
+    [
+     "Friday",
+     "FRIDAY"
+    ],
+    [
+     "Sunday",
+     "SUNDAY"
+    ]
+   ]
+  },
+  {
+   "id": "S6",
+   "kind": "intensifier",
+   "prefix": "a {slot} long meeting",
+   "pairs": [
+    [
+     "very",
+     "really"
+    ],
+    [
+     "quite",
+     "rather"
+    ],
+    [
+     "pretty",
+     "fairly"
+    ],
+    [
+     "really",
+     "truly"
+    ],
+    [
+     "very",
+     "terribly"
+    ],
+    [
+     "rather",
+     "fairly"
+    ],
+    [
+     "very",
+     "super"
+    ],
+    [
+     "really",
+     "seriously"
+    ],
+    [
+     "truly",
+     "very"
+    ],
+    [
+     "quite",
+     "pretty"
+    ]
+   ]
+  },
+  {
+   "id": "S7",
+   "kind": "phrase order",
+   "prefix": "{slot}",
+   "pairs": [
+    [
+     "quickly and quietly",
+     "quietly and quickly"
+    ],
+    [
+     "slowly and carefully",
+     "carefully and slowly"
+    ],
+    [
+     "calmly and clearly",
+     "clearly and calmly"
+    ],
+    [
+     "gently and firmly",
+     "firmly and gently"
+    ],
+    [
+     "softly and slowly",
+     "slowly and softly"
+    ],
+    [
+     "neatly and quickly",
+     "quickly and neatly"
+    ],
+    [
+     "boldly and honestly",
+     "honestly and boldly"
+    ],
+    [
+     "warmly and kindly",
+     "kindly and warmly"
+    ],
+    [
+     "simply and clearly",
+     "clearly and simply"
+    ],
+    [
+     "safely and smoothly",
+     "smoothly and safely"
+    ]
+   ]
+  },
+  {
+   "id": "S8",
+   "kind": "article variant",
+   "prefix": "{slot} questions",
+   "pairs": [
+    [
+     "a few",
+     "several"
+    ],
+    [
+     "many",
+     "lots of"
+    ],
+    [
+     "a lot of",
+     "lots of"
+    ],
+    [
+     "several",
+     "a number of"
+    ],
+    [
+     "some",
+     "a few"
+    ],
+    [
+     "many",
+     "plenty of"
+    ],
+    [
+     "numerous",
+     "many"
+    ],
+    [
+     "the",
+     "these"
+    ],
+    [
+     "those",
+     "the"
+    ],
+    [
+     "some",
+     "certain"
+    ]
+   ]
+  }
+ ],
+ "ambiguity": [
+  {
+   "id": "A1",
+   "kind": "lexical",
+   "x": "They walked to the bank.",
+   "x_a": "They walked to the river bank.",
+   "x_b": "They walked to the savings bank."
+  },
+  {
+   "id": "A2",
+   "kind": "lexical",
+   "x": "He looked at the bat.",
+   "x_a": "He looked at the wooden bat.",
+   "x_b": "He looked at the flying bat."
+  },
+  {
+   "id": "A3",
+   "kind": "lexical",
+   "x": "We watched the crane.",
+   "x_a": "We watched the construction crane.",
+   "x_b": "We watched the wading crane."
+  },
+  {
+   "id": "A4",
+   "kind": "referential",
+   "x": "Anna met Maria after she finished work.",
+   "x_a": "Anna met Maria after Anna finished work.",
+   "x_b": "Anna met Maria after Maria finished work."
+  },
+  {
+   "id": "A5",
+   "kind": "referential",
+   "x": "John called Peter because he was late.",
+   "x_a": "John called Peter because John was late.",
+   "x_b": "John called Peter because Peter was late."
+  },
+  {
+   "id": "A6",
+   "kind": "referential",
+   "x": "Lucy thanked Emma when she arrived.",
+   "x_a": "Lucy thanked Emma when Lucy arrived.",
+   "x_b": "Lucy thanked Emma when Emma arrived."
+  }
+ ],
+ "reference": {
+  "_doc": "Upper reference: two unrelated prefixes with the same filler. Each template's pair-0 A-context is paired with the pair-0 A-context of the template listed next (C1-C2, ..., C8-S1, S1-S2, ..., S8-C1): 16 pairs per filler. Floor: each of the same 16 contexts run twice in separate forward passes."
+ }
+}

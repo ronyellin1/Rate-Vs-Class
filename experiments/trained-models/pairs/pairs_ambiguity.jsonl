@@ -1,0 +1,30 @@
+{"id": "A1-f1", "template": "A1", "kind": "lexical", "filler": 1, "x": "They walked to the bank.", "x_a": "They walked to the river bank.", "x_b": "They walked to the savings bank."}
+{"id": "A1-f2", "template": "A1", "kind": "lexical", "filler": 2, "x": "They walked to the bank.", "x_a": "They walked to the river bank.", "x_b": "They walked to the savings bank."}
+{"id": "A1-f3", "template": "A1", "kind": "lexical", "filler": 3, "x": "They walked to the bank.", "x_a": "They walked to the river bank.", "x_b": "They walked to the savings bank."}
+{"id": "A1-f4", "template": "A1", "kind": "lexical", "filler": 4, "x": "They walked to the bank.", "x_a": "They walked to the river bank.", "x_b": "They walked to the savings bank."}
+{"id": "A1-f5", "template": "A1", "kind": "lexical", "filler": 5, "x": "They walked to the bank.", "x_a": "They walked to the river bank.", "x_b": "They walked to the savings bank."}
+{"id": "A2-f1", "template": "A2", "kind": "lexical", "filler": 1, "x": "He looked at the bat.", "x_a": "He looked at the wooden bat.", "x_b": "He looked at the flying bat."}
+{"id": "A2-f2", "template": "A2", "kind": "lexical", "filler": 2, "x": "He looked at the bat.", "x_a": "He looked at the wooden bat.", "x_b": "He looked at the flying bat."}
+{"id": "A2-f3", "template": "A2", "kind": "lexical", "filler": 3, "x": "He looked at the bat.", "x_a": "He looked at the wooden bat.", "x_b": "He looked at the flying bat."}
+{"id": "A2-f4", "template": "A2", "kind": "lexical", "filler": 4, "x": "He looked at the bat.", "x_a": "He looked at the wooden bat.", "x_b": "He looked at the flying bat."}
+{"id": "A2-f5", "template": "A2", "kind": "lexical", "filler": 5, "x": "He looked at the bat.", "x_a": "He looked at the wooden bat.", "x_b": "He looked at the flying bat."}
+{"id": "A3-f1", "template": "A3", "kind": "lexical", "filler": 1, "x": "We watched the crane.", "x_a": "We watched the construction crane.", "x_b": "We watched the wading crane."}
+{"id": "A3-f2", "template": "A3", "kind": "lexical", "filler": 2, "x": "We watched the crane.", "x_a": "We watched the construction crane.", "x_b": "We watched the wading crane."}
+{"id": "A3-f3", "template": "A3", "kind": "lexical", "filler": 3, "x": "We watched the crane.", "x_a": "We watched the construction crane.", "x_b": "We watched the wading crane."}
+{"id": "A3-f4", "template": "A3", "kind": "lexical", "filler": 4, "x": "We watched the crane.", "x_a": "We watched the construction crane.", "x_b": "We watched the wading crane."}
+{"id": "A3-f5", "template": "A3", "kind": "lexical", "filler": 5, "x": "We watched the crane.", "x_a": "We watched the construction crane.", "x_b": "We watched the wading crane."}
+{"id": "A4-f1", "template": "A4", "kind": "referential", "filler": 1, "x": "Anna met Maria after she finished work.", "x_a": "Anna met Maria after Anna finished work.", "x_b": "Anna met Maria after Maria finished work."}
+{"id": "A4-f2", "template": "A4", "kind": "referential", "filler": 2, "x": "Anna met Maria after she finished work.", "x_a": "Anna met Maria after Anna finished work.", "x_b": "Anna met Maria after Maria finished work."}
+{"id": "A4-f3", "template": "A4", "kind": "referential", "filler": 3, "x": "Anna met Maria after she finished work.", "x_a": "Anna met Maria after Anna finished work.", "x_b": "Anna met Maria after Maria finished work."}
+{"id": "A4-f4", "template": "A4", "kind": "referential", "filler": 4, "x": "Anna met Maria after she finished work.", "x_a": "Anna met Maria after Anna finished work.", "x_b": "Anna met Maria after Maria finished work."}
+{"id": "A4-f5", "template": "A4", "kind": "referential", "filler": 5, "x": "Anna met Maria after she finished work.", "x_a": "Anna met Maria after Anna finished work.", "x_b": "Anna met Maria after Maria finished work."}
+{"id": "A5-f1", "template": "A5", "kind": "referential", "filler": 1, "x": "John called Peter because he was late.", "x_a": "John called Peter because John was late.", "x_b": "John called Peter because Peter was late."}
+{"id": "A5-f2", "template": "A5", "kind": "referential", "filler": 2, "x": "John called Peter because he was late.", "x_a": "John called Peter because John was late.", "x_b": "John called Peter because Peter was late."}
+{"id": "A5-f3", "template": "A5", "kind": "referential", "filler": 3, "x": "John called Peter because he was late.", "x_a": "John called Peter because John was late.", "x_b": "John called Peter because Peter was late."}
+{"id": "A5-f4", "template": "A5", "kind": "referential", "filler": 4, "x": "John called Peter because he was late.", "x_a": "John called Peter because John was late.", "x_b": "John called Peter because Peter was late."}
+{"id": "A5-f5", "template": "A5", "kind": "referential", "filler": 5, "x": "John called Peter because he was late.", "x_a": "John called Peter because John was late.", "x_b": "John called Peter because Peter was late."}
+{"id": "A6-f1", "template": "A6", "kind": "referential", "filler": 1, "x": "Lucy thanked Emma when she arrived.", "x_a": "Lucy thanked Emma when Lucy arrived.", "x_b": "Lucy thanked Emma when Emma arrived."}
+{"id": "A6-f2", "template": "A6", "kind": "referential", "filler": 2, "x": "Lucy thanked Emma when she arrived.", "x_a": "Lucy thanked Emma when Lucy arrived.", "x_b": "Lucy thanked Emma when Emma arrived."}
+{"id": "A6-f3", "template": "A6", "kind": "referential", "filler": 3, "x": "Lucy thanked Emma when she arrived.", "x_a": "Lucy thanked Emma when Lucy arrived.", "x_b": "Lucy thanked Emma when Emma arrived."}
+{"id": "A6-f4", "template": "A6", "kind": "referential", "filler": 4, "x": "Lucy thanked Emma when she arrived.", "x_a": "Lucy thanked Emma when Lucy arrived.", "x_b": "Lucy thanked Emma when Emma arrived."}
+{"id": "A6-f5", "template": "A6", "kind": "referential", "filler": 5, "x": "Lucy thanked Emma when she arrived.", "x_a": "Lucy thanked Emma when Lucy arrived.", "x_b": "Lucy thanked Emma when Emma arrived."}

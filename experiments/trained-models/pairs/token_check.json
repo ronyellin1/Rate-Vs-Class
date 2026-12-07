@@ -1,0 +1,975 @@
+{
+ "gpt2": {
+  "non_single_token_differences": [
+   {
+    "template": "S4",
+    "pair": 0,
+    "a": [
+     "\u0120do",
+     "\u0120not"
+    ],
+    "b": [
+     "\u0120don",
+     "'t"
+    ]
+   },
+   {
+    "template": "S4",
+    "pair": 1,
+    "a": [
+     "\u0120will",
+     "\u0120not"
+    ],
+    "b": [
+     "\u0120won",
+     "'t"
+    ]
+   },
+   {
+    "template": "S4",
+    "pair": 2,
+    "a": [
+     "\u0120cannot"
+    ],
+    "b": [
+     "\u0120can",
+     "'t"
+    ]
+   },
+   {
+    "template": "S4",
+    "pair": 3,
+    "a": [
+     "\u0120did",
+     "\u0120not"
+    ],
+    "b": [
+     "\u0120didn",
+     "'t"
+    ]
+   },
+   {
+    "template": "S4",
+    "pair": 4,
+    "a": [
+     "\u0120should",
+     "\u0120not"
+    ],
+    "b": [
+     "\u0120shouldn",
+     "'t"
+    ]
+   },
+   {
+    "template": "S4",
+    "pair": 5,
+    "a": [
+     "\u0120would",
+     "\u0120not"
+    ],
+    "b": [
+     "\u0120wouldn",
+     "'t"
+    ]
+   },
+   {
+    "template": "S4",
+    "pair": 6,
+    "a": [
+     "\u0120could",
+     "\u0120not"
+    ],
+    "b": [
+     "\u0120couldn",
+     "'t"
+    ]
+   },
+   {
+    "template": "S4",
+    "pair": 7,
+    "a": [
+     "\u0120not"
+    ],
+    "b": [
+     "n",
+     "'t"
+    ]
+   },
+   {
+    "template": "S4",
+    "pair": 8,
+    "a": [
+     "\u0120not"
+    ],
+    "b": [
+     "n",
+     "'t"
+    ]
+   },
+   {
+    "template": "S4",
+    "pair": 9,
+    "a": [
+     "\u0120not"
+    ],
+    "b": [
+     "n",
+     "'t"
+    ]
+   },
+   {
+    "template": "S5",
+    "pair": 0,
+    "a": [
+     "\u0120Monday"
+    ],
+    "b": [
+     "\u0120m",
+     "onday"
+    ]
+   },
+   {
+    "template": "S5",
+    "pair": 1,
+    "a": [
+     "\u0120Tuesday"
+    ],
+    "b": [
+     "\u0120t",
+     "uesday"
+    ]
+   },
+   {
+    "template": "S5",
+    "pair": 2,
+    "a": [
+     "\u0120Wednesday"
+    ],
+    "b": [
+     "\u0120wed",
+     "nesday"
+    ]
+   },
+   {
+    "template": "S5",
+    "pair": 3,
+    "a": [
+     "\u0120Thursday"
+    ],
+    "b": [
+     "\u0120th",
+     "ursday"
+    ]
+   },
+   {
+    "template": "S5",
+    "pair": 4,
+    "a": [
+     "\u0120Friday"
+    ],
+    "b": [
+     "\u0120fr",
+     "iday"
+    ]
+   },
+   {
+    "template": "S5",
+    "pair": 5,
+    "a": [
+     "\u0120Saturday"
+    ],
+    "b": [
+     "\u0120s",
+     "aturday"
+    ]
+   },
+   {
+    "template": "S5",
+    "pair": 6,
+    "a": [
+     "\u0120Sunday"
+    ],
+    "b": [
+     "\u0120sund",
+     "ay"
+    ]
+   },
+   {
+    "template": "S5",
+    "pair": 7,
+    "a": [
+     "\u0120Monday"
+    ],
+    "b": [
+     "\u0120M",
+     "OND",
+     "AY"
+    ]
+   },
+   {
+    "template": "S5",
+    "pair": 8,
+    "a": [
+     "\u0120Friday"
+    ],
+    "b": [
+     "\u0120FR",
+     "ID",
+     "AY"
+    ]
+   },
+   {
+    "template": "S5",
+    "pair": 9,
+    "a": [
+     "\u0120Sunday"
+    ],
+    "b": [
+     "\u0120SUN",
+     "DAY"
+    ]
+   },
+   {
+    "template": "S7",
+    "pair": 0,
+    "a": [
+     "quick",
+     "ly",
+     "\u0120and",
+     "\u0120quietly"
+    ],
+    "b": [
+     "quiet",
+     "ly",
+     "\u0120and",
+     "\u0120quickly"
+    ]
+   },
+   {
+    "template": "S7",
+    "pair": 1,
+    "a": [
+     "slow",
+     "ly",
+     "\u0120and",
+     "\u0120carefully"
+    ],
+    "b": [
+     "care",
+     "fully",
+     "\u0120and",
+     "\u0120slowly"
+    ]
+   },
+   {
+    "template": "S7",
+    "pair": 2,
+    "a": [
+     "cal",
+     "m",
+     "ly",
+     "\u0120and",
+     "\u0120clearly"
+    ],
+    "b": [
+     "clear",
+     "ly",
+     "\u0120and",
+     "\u0120calmly"
+    ]
+   },
+   {
+    "template": "S7",
+    "pair": 3,
+    "a": [
+     "gently",
+     "\u0120and",
+     "\u0120firmly"
+    ],
+    "b": [
+     "f",
+     "irm",
+     "ly",
+     "\u0120and",
+     "\u0120gently"
+    ]
+   },
+   {
+    "template": "S7",
+    "pair": 4,
+    "a": [
+     "soft",
+     "ly",
+     "\u0120and",
+     "\u0120slowly"
+    ],
+    "b": [
+     "slow",
+     "ly",
+     "\u0120and",
+     "\u0120softly"
+    ]
+   },
+   {
+    "template": "S7",
+    "pair": 5,
+    "a": [
+     "ne",
+     "at",
+     "ly",
+     "\u0120and",
+     "\u0120quickly"
+    ],
+    "b": [
+     "quick",
+     "ly",
+     "\u0120and",
+     "\u0120neatly"
+    ]
+   },
+   {
+    "template": "S7",
+    "pair": 6,
+    "a": [
+     "bold",
+     "ly",
+     "\u0120and",
+     "\u0120honestly"
+    ],
+    "b": [
+     "h",
+     "onest",
+     "ly",
+     "\u0120and",
+     "\u0120boldly"
+    ]
+   },
+   {
+    "template": "S7",
+    "pair": 7,
+    "a": [
+     "warm",
+     "ly",
+     "\u0120and",
+     "\u0120kindly"
+    ],
+    "b": [
+     "kind",
+     "ly",
+     "\u0120and",
+     "\u0120warm",
+     "ly"
+    ]
+   },
+   {
+    "template": "S7",
+    "pair": 8,
+    "a": [
+     "sim",
+     "ply",
+     "\u0120and",
+     "\u0120clearly"
+    ],
+    "b": [
+     "clear",
+     "ly",
+     "\u0120and",
+     "\u0120simply"
+    ]
+   },
+   {
+    "template": "S7",
+    "pair": 9,
+    "a": [
+     "safe",
+     "ly",
+     "\u0120and",
+     "\u0120smoothly"
+    ],
+    "b": [
+     "sm",
+     "ooth",
+     "ly",
+     "\u0120and",
+     "\u0120safely"
+    ]
+   },
+   {
+    "template": "S8",
+    "pair": 0,
+    "a": [
+     "a",
+     "\u0120few"
+    ],
+    "b": [
+     "sever",
+     "al"
+    ]
+   },
+   {
+    "template": "S8",
+    "pair": 1,
+    "a": [
+     "many"
+    ],
+    "b": [
+     "l",
+     "ots",
+     "\u0120of"
+    ]
+   },
+   {
+    "template": "S8",
+    "pair": 2,
+    "a": [
+     "a",
+     "\u0120lot"
+    ],
+    "b": [
+     "l",
+     "ots"
+    ]
+   },
+   {
+    "template": "S8",
+    "pair": 3,
+    "a": [
+     "sever",
+     "al"
+    ],
+    "b": [
+     "a",
+     "\u0120number",
+     "\u0120of"
+    ]
+   },
+   {
+    "template": "S8",
+    "pair": 4,
+    "a": [
+     "some"
+    ],
+    "b": [
+     "a",
+     "\u0120few"
+    ]
+   },
+   {
+    "template": "S8",
+    "pair": 5,
+    "a": [
+     "many"
+    ],
+    "b": [
+     "pl",
+     "enty",
+     "\u0120of"
+    ]
+   },
+   {
+    "template": "S8",
+    "pair": 6,
+    "a": [
+     "n",
+     "umerous"
+    ],
+    "b": [
+     "many"
+    ]
+   }
+  ],
+  "non_single_token_targets": [],
+  "filler_tokens": {
+   "filler_1": 367,
+   "filler_2": 368,
+   "filler_3": 365,
+   "filler_4": 357,
+   "filler_5": 365
+  },
+  "filler_min_ok": true
+ },
+ "EleutherAI/pythia-160m": {
+  "non_single_token_differences": [
+   {
+    "template": "S4",
+    "pair": 0,
+    "a": [
+     "\u0120do",
+     "\u0120not"
+    ],
+    "b": [
+     "\u0120don",
+     "'t"
+    ]
+   },
+   {
+    "template": "S4",
+    "pair": 1,
+    "a": [
+     "\u0120will",
+     "\u0120not"
+    ],
+    "b": [
+     "\u0120won",
+     "'t"
+    ]
+   },
+   {
+    "template": "S4",
+    "pair": 2,
+    "a": [
+     "\u0120cannot"
+    ],
+    "b": [
+     "\u0120can",
+     "'t"
+    ]
+   },
+   {
+    "template": "S4",
+    "pair": 3,
+    "a": [
+     "\u0120did",
+     "\u0120not"
+    ],
+    "b": [
+     "\u0120didn",
+     "'t"
+    ]
+   },
+   {
+    "template": "S4",
+    "pair": 4,
+    "a": [
+     "\u0120should",
+     "\u0120not"
+    ],
+    "b": [
+     "\u0120shouldn",
+     "'t"
+    ]
+   },
+   {
+    "template": "S4",
+    "pair": 5,
+    "a": [
+     "\u0120would",
+     "\u0120not"
+    ],
+    "b": [
+     "\u0120wouldn",
+     "'t"
+    ]
+   },
+   {
+    "template": "S4",
+    "pair": 6,
+    "a": [
+     "\u0120could",
+     "\u0120not"
+    ],
+    "b": [
+     "\u0120couldn",
+     "'t"
+    ]
+   },
+   {
+    "template": "S4",
+    "pair": 7,
+    "a": [
+     "\u0120not"
+    ],
+    "b": [
+     "n",
+     "'t"
+    ]
+   },
+   {
+    "template": "S4",
+    "pair": 8,
+    "a": [
+     "\u0120not"
+    ],
+    "b": [
+     "n",
+     "'t"
+    ]
+   },
+   {
+    "template": "S4",
+    "pair": 9,
+    "a": [
+     "\u0120not"
+    ],
+    "b": [
+     "n",
+     "'t"
+    ]
+   },
+   {
+    "template": "S5",
+    "pair": 0,
+    "a": [
+     "\u0120Monday"
+    ],
+    "b": [
+     "\u0120m",
+     "onday"
+    ]
+   },
+   {
+    "template": "S5",
+    "pair": 1,
+    "a": [
+     "\u0120Tuesday"
+    ],
+    "b": [
+     "\u0120t",
+     "uesday"
+    ]
+   },
+   {
+    "template": "S5",
+    "pair": 2,
+    "a": [
+     "\u0120Wednesday"
+    ],
+    "b": [
+     "\u0120wed",
+     "nesday"
+    ]
+   },
+   {
+    "template": "S5",
+    "pair": 3,
+    "a": [
+     "\u0120Thursday"
+    ],
+    "b": [
+     "\u0120th",
+     "ursday"
+    ]
+   },
+   {
+    "template": "S5",
+    "pair": 4,
+    "a": [
+     "\u0120Friday"
+    ],
+    "b": [
+     "\u0120fr",
+     "iday"
+    ]
+   },
+   {
+    "template": "S5",
+    "pair": 5,
+    "a": [
+     "\u0120Saturday"
+    ],
+    "b": [
+     "\u0120satur",
+     "day"
+    ]
+   },
+   {
+    "template": "S5",
+    "pair": 6,
+    "a": [
+     "\u0120Sunday"
+    ],
+    "b": [
+     "\u0120sun",
+     "day"
+    ]
+   },
+   {
+    "template": "S5",
+    "pair": 7,
+    "a": [
+     "\u0120Monday"
+    ],
+    "b": [
+     "\u0120MON",
+     "DAY"
+    ]
+   },
+   {
+    "template": "S5",
+    "pair": 8,
+    "a": [
+     "\u0120Friday"
+    ],
+    "b": [
+     "\u0120FR",
+     "ID",
+     "AY"
+    ]
+   },
+   {
+    "template": "S5",
+    "pair": 9,
+    "a": [
+     "\u0120Sunday"
+    ],
+    "b": [
+     "\u0120SUN",
+     "DAY"
+    ]
+   },
+   {
+    "template": "S7",
+    "pair": 0,
+    "a": [
+     "quick",
+     "ly",
+     "\u0120and",
+     "\u0120quietly"
+    ],
+    "b": [
+     "quiet",
+     "ly",
+     "\u0120and",
+     "\u0120quickly"
+    ]
+   },
+   {
+    "template": "S7",
+    "pair": 1,
+    "a": [
+     "slow",
+     "ly",
+     "\u0120and",
+     "\u0120carefully"
+    ],
+    "b": [
+     "care",
+     "fully",
+     "\u0120and",
+     "\u0120slowly"
+    ]
+   },
+   {
+    "template": "S7",
+    "pair": 2,
+    "a": [
+     "cal",
+     "m",
+     "ly",
+     "\u0120and",
+     "\u0120clearly"
+    ],
+    "b": [
+     "clearly",
+     "\u0120and",
+     "\u0120calmly"
+    ]
+   },
+   {
+    "template": "S7",
+    "pair": 3,
+    "a": [
+     "gently",
+     "\u0120and",
+     "\u0120firmly"
+    ],
+    "b": [
+     "firm",
+     "ly",
+     "\u0120and",
+     "\u0120gently"
+    ]
+   },
+   {
+    "template": "S7",
+    "pair": 4,
+    "a": [
+     "soft",
+     "ly",
+     "\u0120and",
+     "\u0120slowly"
+    ],
+    "b": [
+     "slow",
+     "ly",
+     "\u0120and",
+     "\u0120softly"
+    ]
+   },
+   {
+    "template": "S7",
+    "pair": 5,
+    "a": [
+     "ne",
+     "at",
+     "ly",
+     "\u0120and",
+     "\u0120quickly"
+    ],
+    "b": [
+     "quick",
+     "ly",
+     "\u0120and",
+     "\u0120neatly"
+    ]
+   },
+   {
+    "template": "S7",
+    "pair": 6,
+    "a": [
+     "bold",
+     "ly",
+     "\u0120and",
+     "\u0120honestly"
+    ],
+    "b": [
+     "hon",
+     "estly",
+     "\u0120and",
+     "\u0120bold",
+     "ly"
+    ]
+   },
+   {
+    "template": "S7",
+    "pair": 7,
+    "a": [
+     "warm",
+     "ly",
+     "\u0120and",
+     "\u0120kindly"
+    ],
+    "b": [
+     "kind",
+     "ly",
+     "\u0120and",
+     "\u0120warm",
+     "ly"
+    ]
+   },
+   {
+    "template": "S7",
+    "pair": 8,
+    "a": [
+     "sim",
+     "ply",
+     "\u0120and",
+     "\u0120clearly"
+    ],
+    "b": [
+     "clearly",
+     "\u0120and",
+     "\u0120simply"
+    ]
+   },
+   {
+    "template": "S7",
+    "pair": 9,
+    "a": [
+     "s",
+     "af",
+     "ely",
+     "\u0120and",
+     "\u0120smoothly"
+    ],
+    "b": [
+     "smooth",
+     "ly",
+     "\u0120and",
+     "\u0120safely"
+    ]
+   },
+   {
+    "template": "S8",
+    "pair": 0,
+    "a": [
+     "a",
+     "\u0120few"
+    ],
+    "b": [
+     "several"
+    ]
+   },
+   {
+    "template": "S8",
+    "pair": 1,
+    "a": [
+     "many"
+    ],
+    "b": [
+     "l",
+     "ots",
+     "\u0120of"
+    ]
+   },
+   {
+    "template": "S8",
+    "pair": 2,
+    "a": [
+     "a",
+     "\u0120lot"
+    ],
+    "b": [
+     "l",
+     "ots"
+    ]
+   },
+   {
+    "template": "S8",
+    "pair": 3,
+    "a": [
+     "several"
+    ],
+    "b": [
+     "a",
+     "\u0120number",
+     "\u0120of"
+    ]
+   },
+   {
+    "template": "S8",
+    "pair": 4,
+    "a": [
+     "some"
+    ],
+    "b": [
+     "a",
+     "\u0120few"
+    ]
+   },
+   {
+    "template": "S8",
+    "pair": 5,
+    "a": [
+     "many"
+    ],
+    "b": [
+     "pl",
+     "enty",
+     "\u0120of"
+    ]
+   },
+   {
+    "template": "S8",
+    "pair": 6,
+    "a": [
+     "numer",
+     "ous"
+    ],
+    "b": [
+     "many"
+    ]
+   }
+  ],
+  "non_single_token_targets": [],
+  "filler_tokens": {
+   "filler_1": 375,
+   "filler_2": 371,
+   "filler_3": 368,
+   "filler_4": 364,
+   "filler_5": 369
+  },
+  "filler_min_ok": true
+ },
+ "_doc": "pythia-160m and pythia-410m share one tokenizer. Differences that are not single tokens are kept (spec: 'where possible; log any that aren't')."
+}
