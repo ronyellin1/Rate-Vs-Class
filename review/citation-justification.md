@@ -1,4 +1,4 @@
-# Citation justification — “Rate, class, and the missing conserved quantity in language models” (Draft 8u, 2026-11-13; [42]–[48] added 2026-12-03/04)
+# Citation justification — “Rate, class, and the missing conserved quantity in language models” (Draft 8v, 2026-11-13; [42]–[48] added 2026-12-03/04; [49] added 2026-12-12)
 
 For a co-author or a referee. One entry per reference: the sentence(s) in the paper that cite it, the source, where in the source the cited claim comes from, and why it is cited. “Read” records what was read in the coordinating chat; nothing remains to be filled; every reference was read at the level its claim requires. The working audit with its actions is `reference-audit.md`.
 
@@ -567,3 +567,17 @@ For a co-author or a referee. One entry per reference: the sentence(s) in the pa
 **Read:** arXiv page (v1, 9 Oct 2024; no venue) and PDF, 2026-12-04: §1 model (unit sphere, softmax of β⟨x_i,x_j⟩, no Q/K/V, no mask); Theorem 1.2 — (β, ε)-separated start in k caps, γ(β) = 1 − α − 8ε − β^{-1} log(2n²/ε) > 0: tokens stay in their enlarged caps until T₂ ≥ (ε/n)e^{(1−α)β}, within 2e^{−λβ} of each other after T₁; bounds only, no eigenvalue or exact rate, no antipodal analysis; §6 saddle-to-saddle dynamics, staircase energy (Thm 6.4); conjecture credited to [5], Problem 1.
 
 *Finding:* Corrects paper 1: the metastability [5] posed is proved, with a lifetime bound whose exponent for two opposite clusters is the 2β of eq. (6). The exact rate, the equality form of the lifetime law and the measured merge times remain paper 1’s. Proposed by the paper-2 chat; approved by Ron 2026-12-04.
+
+## [49] S. Raju, P. Netrapalli, "A model of errors in transformers," arXiv:2601.14175 (2026); ICML 2026.
+
+**Cited in the paper for:**
+- *§2.2* — “An independent description of error on deterministic, repetitive tasks — list reversal, arithmetic, Tower of Hanoi, each held within one context — was fitted by Raju and Netrapalli [49]: accuracy falls with task length c as an incomplete-gamma function of a per-token noise rate r, which sets the length at which errors appear, and an exponent q, which alone sets the power-law tail (a ∝ c^{−q} at their α = 1; their eq. (29)). The split is the one made here, and the regime is the first branch above: their fixed attention parameters carry an early key error into every later step (their Appendix A.3), so the written output is a state that is never forgotten and the error accumulates without saturating, at any exponent of c. Whether q is structural in our sense is open; on their fits it varies with model and prompt (0.24–13.9), so we make no class claim, and the test is the one of §4.3 — a scale sweep within one architecture family at fixed task and prompt.”
+
+**Taken from (in the source):** eq. (1); eq. (29) for the tail (their §2.5 sentence says c^{−2αq}, the equation gives c^{−αq}; checked in `code/raju_tail_check.py`, slope = −αq for nine (q, α) pairs); assumptions [A1]–[A4]; §2.2; Table 2; Appendix A.2–A.4; §4.
+
+**Why it is cited:** The only other two-parameter description of error accumulation in trained models that separates a rate from an exponent the rate does not touch; it is refereed (ICML 2026) and was brought to us by its author after the posting. The paragraph states what maps (r ↔ ε; their accumulation ↔ the Tε branch of Prop. 2, with their Appendix A.3 as the mechanism — fixed attention parameters, an early key error never forgotten within the window) and what does not: q is not shown to be structural, since on their own fits it ranges from 0.24 to 13.9 across models and prompts and they state that both parameters vary with prompt and model. The sentence therefore makes no class claim and names the test that would decide it — the scale sweep of §4.3, since by their Appendix A.2 temperature is not a rate knob in their model.
+
+**Read:** arXiv page (v2, 13 Nov 2026; no venue on the page), ICML 2026 page (poster, 7 Jul 2026) and PDF, 2026-12-12 — see the audit row.
+
+*Finding:* Strengthens paper 1 without changing it: an independent, refereed measurement shows the rate/exponent split within one window, in the regime Prop. 2 calls the accumulating branch. Brought by S. Raju by email 2026-12-12; approved by Ron 2026-12-12.
+

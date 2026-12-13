@@ -37,6 +37,10 @@ i = body.index("## References")
 main_md, refs_md = body[:i], body[i:]
 # the manuscript's Data-availability section is re-added by each wrapper in its own form
 main_md = re.sub(r"## Data availability\n.*?(?=\n## |\Z)", "", main_md, flags=re.S)
+# the Acknowledgements section likewise: arxiv.tex prints it as a starred section, jstat.tex as \ack{}
+ack_m = re.search(r"## Acknowledgements\n(.*?)(?=\n## |\Z)", main_md, re.S)
+ACK = ack_m.group(1).strip() if ack_m else ""
+main_md = re.sub(r"## Acknowledgements\n.*?(?=\n## |\Z)", "", main_md, flags=re.S)
 
 # figures: copy and point at figures/
 for fig in set(re.findall(r"\]\(([^)]+\.pdf)\)", main_md)):
@@ -132,6 +136,8 @@ arxiv = rf"""% arXiv version — article class, pdflatex.
 {abstract}
 \end{{abstract}}
 \input{{body}}
+\section*{{Acknowledgements}}
+{ACK}
 \section*{{Data availability}}
 Code, result files, figure scripts and the pre-registered task specifications are at https://github.com/ronyellin1/Rate-Vs-Class.
 \input{{refs}}
@@ -178,7 +184,7 @@ jstat = rf"""% JSTAT version — IOP's iopjournal class (iopjournal.cls from IOP
 \end{{abstract}}
 \input{{body}}
 \input{{refs}}
-\ack{{[ACKNOWLEDGEMENTS — TO BE ADDED.]}}
+\ack{{{ACK}}}
 \funding{{This work was carried out at KMS Lighthouse and received no dedicated funding.}}
 \data{{Code, result files, figure scripts and the pre-registered task specifications are at https://github.com/ronyellin1/Rate-Vs-Class.}}
 \end{{document}}
