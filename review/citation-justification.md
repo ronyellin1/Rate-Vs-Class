@@ -1,4 +1,4 @@
-# Citation justification — “Rate, class, and the missing conserved quantity in language models” (Draft 8v, 2026-11-13; [42]–[48] added 2026-12-03/04; [49] added 2026-12-12)
+# Citation justification — “Rate, class, and the missing conserved quantity in language models” (Draft 8v, 2026-11-13; [42]–[48] added 2026-12-03/04; [49] added 2026-12-12; [2], [5], [11], [44], [46], [47] to version of record and [38] to its ICLR venue, 2026-12-17)
 
 For a co-author or a referee. One entry per reference: the sentence(s) in the paper that cite it, the source, where in the source the cited claim comes from, and why it is cited. “Read” records what was read in the coordinating chat; nothing remains to be filled; every reference was read at the level its claim requires. The working audit with its actions is `reference-audit.md`.
 
@@ -14,7 +14,7 @@ For a co-author or a referee. One entry per reference: the sentence(s) in the pa
 
 **Read:** Full text read 2026-11-07 (v2): error ∝ (N/N_c)^(−α), α ≈ 0.05–0.1 from the Kaplan fits, “simply too small to be sustainable”; by their own definition (a sign change of the exponent) scaling is “wall-free, for now”; proposed mechanism: non-Gaussian fluctuations. The phrase “reliability wall” does not occur.
 
-## [2] P. V. Coveney, R. Highfield, "AI needs physics more than physics needs AI," arXiv:2512.16344 (2025).
+## [2] P. V. Coveney, R. Highfield, "AI needs physics more than physics needs AI," *Front. Phys.* **13**, 1731777 (2026), doi:10.3389/fphy.2025.1731777; arXiv:2512.16344.
 
 **Cited in the paper for:**
 - *§1* — “the argument from physics of [2]”
@@ -49,17 +49,18 @@ For a co-author or a referee. One entry per reference: the sentence(s) in the pa
 
 **Read:** Reprint read: conservation laws as the origin of the hydrodynamic (slow) modes; “one transport equation connected with each differential conservation law.”
 
-## [5] B. Geshkovski, C. Letrouit, Y. Polyanskiy, P. Rigollet, "A mathematical perspective on Transformers," arXiv:2312.10794 (v5, 2025).
+## [5] B. Geshkovski, C. Letrouit, Y. Polyanskiy, P. Rigollet, "A mathematical perspective on Transformers," *Bull. Amer. Math. Soc.* **62**(3), 427–479 (2025), doi:10.1090/bull/1863; arXiv:2312.10794 (v5).
 
 **Cited in the paper for:**
 - *§1* — “the interacting-particle model of a transformer [5]”
 - *§2.1* — projector I − xxᵀ for unit tokens “as in [5]”
 - *§3* — depth as time [13, 5]; “the analysis of [5] instead places the state on the sphere and projects the flow”
 - *§4.1* — the model used: tokens in ℝᵈ, softmax(β⟨zᵢ,zⱼ⟩)
-- *§4.2* — “the two-timescale metastability that [5] lists as an open problem”
+- *§4.2* — “the two-timescale metastability posed in [5] and proved in [48]”
 - *App. A* — “which is why [5] and the code keep tokens on the sphere”
+- *App. A and §4.2* (added 2026-12-18) — “This is the equiangular equation of [5, Theorem 6.8 and eq. (6.9), numbering of the arXiv version] at n = 2, derived there for orthogonal initial tokens, γ(0) = 0, so that γ = cos θ stays in [0, 1); here the same symmetry argument is continued to γ < 0, and the equation is used at the antipodal fixed point γ = −1, which that case does not reach.” Source: Theorem 6.8 and eq. (6.9), §6.2 of arXiv v5, read 2026-12-18 — the ODE for the common cosine of n pairwise orthogonal initial tokens; nothing at the antipode. The form of the reduction is theirs; its use at γ = −1, eq. (6), the lifetime law and the merge times are paper 1's.
 
-**Taken from (in the source):** Full text (v5): the interacting-particle model with A_ij = softmax_j(β⟨z_i,z_j⟩), Q=K=V=I; the sphere as an explicit modelling assumption; metastability as Open Problem 1.
+**Taken from (in the source):** Full text (arXiv v5; version of record Bull. Amer. Math. Soc. 62(3), 427–479, identified 2026-12-17 via the Crossref record of DOI 10.1090/bull/1863; numbering below is arXiv v5's): the interacting-particle model with A_ij = softmax_j(β⟨z_i,z_j⟩), Q=K=V=I; the sphere as an explicit modelling assumption; metastability as Open Problem 1.
 
 **Why it is cited:** Method. §4 computes the paper's minimal model on their system; §2.1 and App. A use their projector and their reason for the sphere; §4.2 names the metastability they list as open.
 
@@ -126,7 +127,7 @@ For a co-author or a referee. One entry per reference: the sentence(s) in the pa
 
 **Read:** Full text read 2026-11-07 (PDF from Ron): p. 393 — “at each level of complexity entirely new properties appear”; “the ability to reduce everything to simple fundamental laws does not imply the ability to start from those laws and reconstruct the universe.”
 
-## [11] D. C. Krakauer, J. W. Krakauer, M. Mitchell, "Large language models and emergence: a complex systems perspective," arXiv:2506.11135 (2025).
+## [11] D. C. Krakauer, M. Mitchell, J. W. Krakauer, "Large language models and emergence: a complex systems perspective," *Phil. Trans. R. Soc. A* **384**, 20250014 (2026), doi:10.1098/rsta.2025.0014; arXiv:2506.11135.
 
 **Cited in the paper for:**
 - *§2.4* — “the levels-of-description argument [10, 11]”
@@ -428,7 +429,7 @@ For a co-author or a referee. One entry per reference: the sentence(s) in the pa
 
 **Read:** arXiv page read 2026-11-07: normalization statistics from the summed inputs within a layer for a single case; “performs exactly the same computation at training and test times”; no venue on the page.
 
-## [38] M. Ranzato, S. Chopra, M. Auli, W. Zaremba, "Sequence level training with recurrent neural networks," arXiv:1511.06732 (v7, 2016).
+## [38] M. Ranzato, S. Chopra, M. Auli, W. Zaremba, "Sequence level training with recurrent neural networks," *Proc. ICLR 2016* (conference track); arXiv:1511.06732 (v7).
 
 **Cited in the paper for:**
 - *§2.2* — “the mismatch between next-word training and whole-sequence generation that makes generation brittle [38]”
@@ -499,7 +500,7 @@ For a co-author or a referee. One entry per reference: the sentence(s) in the pa
 *Finding:* The converse Remark of §2.3 in the mutual-information measure; cited as the counterpart, not as the source. Proposed by the paper-2 chat; approved by Ron 2026-12-03.
 
 
-## [44] T. He, J. Zhang, Z. Zhou, J. Glass, "Exposure bias versus self-recovery: are distortions really incremental for autoregressive text generation?," arXiv:1905.10617 (2021).
+## [44] T. He, J. Zhang, Z. Zhou, J. Glass, "Exposure bias versus self-recovery: are distortions really incremental for autoregressive text generation?," *Proc. EMNLP 2021*, 5087–5102, doi:10.18653/v1/2021.emnlp-main.415; arXiv:1905.10617.
 
 **Cited in the paper for:**
 - *§2.4* — “Measured on the quality of the text, the mismatch is small and does not grow with the length of the prefix, and generation recovers from a corrupted prefix within a few tens of tokens [44]: the surface mixes, as §2.2 says it must on a finite window. What §4.3 measures is whether a stated fact survives that mixing.”
@@ -508,7 +509,7 @@ For a co-author or a referee. One entry per reference: the sentence(s) in the pa
 
 **Why it is cited:** §2.4 cites [38] for the train/generate mismatch; this paper reports the mismatch small on text-quality measures and not growing with prefix length, with recovery from a corrupted prefix. In the terms of §2.2 that is δ_W < 1 — the surface relaxes — and it is consistent with, not against, the measurement of §4.3, which asks what survives the relaxation. Pre-empting the objection costs one sentence.
 
-**Read:** arXiv page (v10, 6 Sep 2021; PDF marked “Preprint”, no venue) and PDF, 2026-12-03: Transformer-XL (16 layers) on half of WikiText-103 and a 3-layer LSTM; EB-M (BLEU/NIST/METEOR ratio, data vs model prefixes), EB-C (TV/JS of next-word distributions); prefixes 20–60 tokens (to 100–120), generations of 20; abstract and §8: distortion “limited”, “does not seem to be incremental”, gap “not enlarged as prefix length grows”; §4 Table 1 and §6.2 Fig. 3: shuffled or random prefixes still give coherent text, EB-M_gap falls as the generated gap grows (“self-recovery”). No metric measures retention of a specific fact.
+**Read:** arXiv page (v10, 6 Sep 2021; PDF marked “Preprint”) and PDF, 2026-12-03 (version of record EMNLP 2021, ACL Anthology 2021.emnlp-main.415, seen 2026-12-17; section numbers below are those of arXiv v10): Transformer-XL (16 layers) on half of WikiText-103 and a 3-layer LSTM; EB-M (BLEU/NIST/METEOR ratio, data vs model prefixes), EB-C (TV/JS of next-word distributions); prefixes 20–60 tokens (to 100–120), generations of 20; abstract and §8: distortion “limited”, “does not seem to be incremental”, gap “not enlarged as prefix length grows”; §4 Table 1 and §6.2 Fig. 3: shuffled or random prefixes still give coherent text, EB-M_gap falls as the generated gap grows (“self-recovery”). No metric measures retention of a specific fact.
 
 *Finding:* The objection a referee would raise against §2.2/§2.4, turned into what it is: the surface mixing of a finite-window chain. Raised by the paper-2 chat; approved by Ron 2026-12-03.
 
@@ -526,21 +527,21 @@ For a co-author or a referee. One entry per reference: the sentence(s) in the pa
 
 *Finding:* The controlled placement comparison for the growth of the state exists at scale; the §5.3 promise is narrowed to what it does not contain — the perturbation through depth with the readout separated from the norm. Proposed by the paper-2 chat; approved by Ron 2026-12-03.
 
-## [46] N. Karagodin, Y. Polyanskiy, P. Rigollet, "Clustering in causal attention masking," arXiv:2411.04990 (2024).
+## [46] N. Karagodin, Y. Polyanskiy, P. Rigollet, "Clustering in causal attention masking," *Advances in Neural Information Processing Systems* **37** (NeurIPS 2024), doi:10.52202/079017-3673; arXiv:2411.04990.
 
 **Cited in the paper for:**
 - *§4.2* — “For the causally masked flow with V = I, [46] prove convergence of almost every start to the first token’s position, for any Q, K and β, and note that the collapse is seldom seen numerically because clustered states persist; their proof identifies the antipodal two-cluster state as unstable, with d − 1 positive eigenvalues given by the attention weight between antipodal points. Eq. (6) below is that eigenvalue in closed form for the unmasked flow, with its lifetime law and the measured merge times.”
 
 **Taken from (in the source):** §1; §2; Theorem 4.1 and its proof (App. B.2); §5–6.
 
-**Why it is cited:** §4.2 reports the two-timescale metastability [5] lists as open and gives the antipodal saddle’s escape rate in closed form. The nearest published treatment of the masked flow proves the collapse, observes the persistence, and finds the antipodal state unstable with d − 1 positive eigenvalues equal to the cross weight — the same object. Naming it places eq. (6) correctly: the closed form and the lifetime law are the addition.
+**Why it is cited:** §4.2 reports the two-timescale metastability posed in [5] and proved in [48], and gives the antipodal saddle’s escape rate in closed form. The nearest published treatment of the masked flow proves the collapse, observes the persistence, and finds the antipodal state unstable with d − 1 positive eigenvalues equal to the cross weight — the same object. Naming it places eq. (6) correctly: the closed form and the lifetime law are the addition.
 
-**Read:** arXiv page (v2, 10 Nov 2024; no venue) and PDF, 2026-12-03: §2 model (sphere, causal mask, softmax with β, V = I in Thm 4.1); Theorem 4.1 / App. B.2 — almost every start converges to x_1(0) for any Q, K, β; §1 “seldom observed numerically”, §5 clusters persist to t = 500 (Fig. 2); no lifetime or escape-rate formula (§6: “falls short of proving meta-stable clustering”); App. B.2: d − 1 real positive eigenvalues w(ξ, −ξ) at the antipodal configuration; §5.2 / Thm 5.2 frozen tokens, β ≳ log N.
+**Read:** arXiv page (v2, 10 Nov 2024) and PDF, 2026-12-03 (version of record NeurIPS 2024, proceedings page seen 2026-12-17; the frozen-token theorem is 5.1 in the proceedings version per the paper-2 chat, 5.2 in arXiv v2 as cited below): §2 model (sphere, causal mask, softmax with β, V = I in Thm 4.1); Theorem 4.1 / App. B.2 — almost every start converges to x_1(0) for any Q, K, β; §1 “seldom observed numerically”, §5 clusters persist to t = 500 (Fig. 2); no lifetime or escape-rate formula (§6: “falls short of proving meta-stable clustering”); App. B.2: d − 1 real positive eigenvalues w(ξ, −ξ) at the antipodal configuration; §5.2 / Thm 5.2 frozen tokens, β ≳ log N.
 
 *Finding:* The published treatment of the causal-mask flow, from the group of [5]; its instability argument at the antipodal state is the qualitative form of eq. (6) and of the d − 1 unstable directions. Paper 1 adds the closed form, the lifetime law and the measured merge times. Proposed by the paper-2 chat; approved by Ron 2026-12-04.
 
 
-## [47] C. Altafini, "Multistability of self-attention dynamics in Transformers," arXiv:2511.11553 (2025).
+## [47] C. Altafini, "Multistability of self-attention dynamics in Transformers," *IEEE Trans. Automat. Control* **71**(10), 6582–6595 (2026), doi:10.1109/TAC.2026.3687461; arXiv:2511.11553 (lemma numbering cited follows the arXiv version).
 
 **Cited in the paper for:**
 - *§4.2* — “That is for the flow of eq. (2), whose value map is the identity; with a symmetric value map that has a simple dominant direction, the two-cluster state aligned with it can be asymptotically stable [47], a case not treated here.”
@@ -551,7 +552,7 @@ For a co-author or a referee. One entry per reference: the sentence(s) in the pa
 
 **Why it is cited:** §4.2 says a few-cluster state is a saddle. That is proved and measured for eq. (2) with the identity value map; this paper shows the two-cluster state can be asymptotically stable when the value map has a simple dominant direction. Without the clause a reader who knows it would read the saddle statement as general.
 
-**Read:** arXiv page (v1, 14 Nov 2025, cs.LG; no venue) and PDF, 2026-12-03: §2 eq. (1) (unit tokens, tangent projection, general Q, K, no mask); Assumption 1 (V symmetric, simple positive dominant eigenvalue; V = I excluded); equilibrium classes §4.1/§5.1; Theorem 2 and Lemma 10 (bipartite consensus asymptotically stable under conditions on group sizes and spectrum); Examples 1(c), 3; Lemma 4 (uniform attention: bipartite states unstable; eigenvalues vanish for equal groups, not addressed).
+**Read:** arXiv page (v1, 14 Nov 2025, cs.LG) and PDF, 2026-12-03 (version of record IEEE Trans. Automat. Control 71(10), 6582–6595, IEEE Xplore page seen 2026-12-17; journal text paywalled, not read; lemma numbers are those of arXiv v1): §2 eq. (1) (unit tokens, tangent projection, general Q, K, no mask); Assumption 1 (V symmetric, simple positive dominant eigenvalue; V = I excluded); equilibrium classes §4.1/§5.1; Theorem 2 and Lemma 10 (bipartite consensus asymptotically stable under conditions on group sizes and spectrum); Examples 1(c), 3; Lemma 4 (uniform attention: bipartite states unstable; eigenvalues vanish for equal groups, not addressed).
 
 *Finding:* Closes a gap: paper 1’s “a saddle” holds for V = I; with a dominant value direction the aligned two-cluster state can be stable. The clause states the condition. Proposed by the paper-2 chat; approved by Ron 2026-12-04.
 
